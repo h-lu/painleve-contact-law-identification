@@ -8,7 +8,7 @@ authors:
     affiliation: Shanghai Institute of Technology
     orcid: "https://orcid.org/0009-0000-2717-5968"
 date-released: "2026-12-07"
-version: 1.0.0
+version: 1.0.1
 repository-code: "https://github.com/h-lu/painleve-contact-law-identification"
 keywords: [Painlevé paradox, compliant contact, impact cascades, inverse problems, parameter identification, dynamic jam]
 preferred-citation:
@@ -19,5 +19,5 @@ preferred-citation:
       given-names: Haibo
       orcid: "https://orcid.org/0009-0000-2717-5968"
   year: 2026
-  doi: "10.5281/zenodo.24915586"
-  url: "https://doi.org/10.5281/zenodo.24915586"
+  doi: "10.5281/zenodo.24928235"
+  url: "https://doi.org/10.5281/zenodo.24928235"
