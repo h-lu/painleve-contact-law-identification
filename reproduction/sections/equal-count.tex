@@ -1,0 +1,171 @@
+\section{Two different exponents with the same complete record}\label{sec:matching-new}
+When the depth is hidden, the outer duration per unit depth in \eqref{eq:known-depth-clock} is unavailable. We ask how much can be recovered if the recorder follows every visit from launch to stop. Its ordered list \(\mathcal L_{\rm det}\) has one entry per connected visit to \(y<-\delta\). Each entry gives the elapsed time below the level and the enclosing touchdown position, or an initial-excursion flag if the penetration was already under way at launch. Flags indicate whether launch or stop cuts the visit. If the enclosing contact has not reopened to \(y=0\) before the stop, the recorder flags the penetration as incomplete. Its visit below the detector level may already have ended. Grazing gives no entry. The list omits absolute crossing times and waiting times. On the strictly detected domain, the entries for the last two completed contacts supply \(Y\).
+
+Two runs with the same positions \(d,D\) have the same fitted damping \(\widehat\eta\). If they also have the same physical touchdown number \(3+j\) at \(D\), hence the same outer index \(j\), they share the fitted phase \(\rho^{-j}\ph_{\widehat\eta}(D)\). By \eqref{eq:cascade-phase}, this is \(A_{\rm in}\log(1/\eps)+\chi\) to algebraic accuracy, while the logarithm of \(T_D\) contains \(-\texp(P)\log(1/\eps)-t(P)\log b_0\). Eliminating compliance leaves the combination
+\begin{equation}
+ \begin{aligned}
+ \bias(H,k)&=\frac{\chi(H,k)}{A_{\rm in}}-\frac{\log b_0(H)}{P(H)},\\
+ \mathcal D&=\max_{\substack{P(H_1)=P(H_2)=p,\ \eta(H_1)=\eta(H_2)\\
+                            H_i\in\HH,\ k_i\in\mathcal K}}
+          p(p+1)|\bias(H_2,k_2)-\bias(H_1,k_1)|.
+ \end{aligned}\label{eq:spread}
+\end{equation}
+Thus \(\mathcal D\) measures the allowed variation in entrance phase and amplitude \emph{at fixed exponent and damping}. We call a regular family \(\HH\) a \emph{product family} if there is a continuous surjection \(I\times\Theta\times Z\to\HH\) with compact \(Z\) whose first two coordinates prescribe \(P,\eta\).
+
+Both observation rules in Proposition~\ref{thm:counter} concern runs in which the last two contacts completed before the stop both penetrate strictly beyond that run's detector depth. Their touchdown positions and durations below the detector level give \(Y\). The observer receives either \(Y\) or the full visit list \(\mathcal L_{\rm det}\), in each case together with the outer index \(j\) of the later touchdown, whose physical number is \(3+j\). The two runs constructed for the lower bound each have exactly two entries, one for each selected contact.
+
+\begin{proposition}[Equal counts and an unknown physical depth]\label{thm:counter}
+Fix the data of Proposition~\ref{prop:jam}, then a sufficiently small fixed \(s\). With \(O=(\mathcal L_{\rm det},j)\) or \(O=(Y,j)\), unknown \(\eps\le E\) and unknown \(\delta\in[0,\bar\delta]\),
+\[
+ \limsup_{E\downarrow0}\log(1/E)\,\risk^O(E;s)\le \mathcal D/2.
+\]
+On a product family the limit exists and equals \(\mathcal D/2\). The lower bound is attained asymptotically by pairs of finite-compliance trajectories with exactly the same count and exactly the same complete list. Both entries are complete and all flags are clear. Each trajectory uses one positive depth on its own penetration scale. In particular there are such families with \(\mathcal D>0\), even at a common fixed elastic amplitude.
+\end{proposition}
+
+\input{figures/record-selection}
+
+The pairs in Proposition~\ref{thm:counter} also give the lower bound when the count is hidden.
+
+\subsection{The upper bound from the common count and clocks}
+The two positions give the same fitted phase, and the two durations constrain the difference in levels even when one inner visit barely reaches the detector.
+\begin{proof}[Proof of the upper bound]
+For two compatible runs with common outer index \(j\) write \(\mathcal L_i=\log(1/\eps_i)\), \(p_i=P(H_i)\), \(\chi_i=\chi(H_i,k_i)\) and \(\bias_i=\bias(H_i,k_i)\). Since the fitted phase and the count agree, subtracting \eqref{eq:cascade-phase} for the two runs gives \(\mathcal L_2-\mathcal L_1=(\chi_1-\chi_2)/A_{\rm in}+O_s(E^{\nu_\varphi})\). At fixed \(s\), the dimensionless outer time has bounded logarithm \(\log M_D(p_i,\eta_i;\alpha l)\) for every admissible inner level \(l\). Thus the common outer duration in \eqref{eq:cascade-clocks} gives \((\texp(p_2)-\texp(p_1))\mathcal L_1=O_s(1)\), hence \(p_2-p_1=O_s(1/\mathcal L_1)\).
+
+The common position fit gives \(\eta_2-\eta_1=O_s(E^\nu)\). Write \(i_1,i_2\) for the inner levels clipped to the first reference peak. Moving both fits to \((p_1,\eta_1)\) costs \(O_s(|p_2-p_1|+E^a)\) in the ratio, by \textup{(A2)(ii)} and its zero extension. Since the measured ratios agree, \textup{(A2)(i)} gives
+\[
+ c_s|i_2^{t(p_1)}-i_1^{t(p_1)}|
+ \le |R(p_1,\eta_1;i_2)-R(p_1,\eta_1;i_1)|
+ \le C_s(|p_2-p_1|+E^a).
+\]
+The difference between \(\log M_D(p_2,\eta_2;\alpha i_2)\) and \(\log M_D(p_1,\eta_1;\alpha i_1)\) has the same bound. Indeed, first vary the exponent and damping at fixed level, then use Lipschitz continuity in \(i^{t(p_1)}\). Clipping changes the outer logarithm only near a positive inner peak and costs \(O_s(E^a)\), reducing \(a>0\) if necessary.
+
+Subtracting the absolute clocks \eqref{eq:cascade-clocks} and using \(t(p)=\texp(p)/p\) gives
+\begin{equation}
+ (\texp(p_2)-\texp(p_1))(\mathcal L_1+\log b_{0,1}/p_1)
+ =\texp(p_2)(\bias_2-\bias_1)+O_s(|p_2-p_1|+E^a).
+ \label{eq:clock-difference}
+\end{equation}
+Since \(\texp/\texp'=p(p+1)\), Taylor expansion yields
+\begin{equation}
+ \mathcal L_1(p_2-p_1)=p_1(p_1+1)(\bias_2-\bias_1)+o_s(1)
+ \label{eq:compat}
+\end{equation}
+uniformly as \(E\downarrow0\). Any limit of compatible pairs has equal exponents and equal damping by the preceding bounds. Compactness, continuity in \eqref{eq:spread}, \(\log(1/E)\le\mathcal L_1\), and \eqref{eq:risk-cascade} give the upper bound.
+\end{proof}
+
+In particular, if \(\bias\) is constant at each fixed \((P,\eta)\), then \(\risk^O(E;s)=o_s(1/\log(1/E))\). If \(\bias\) is a Lipschitz function of \((P,\eta)\) on the realized set, then \(|\bias_2-\bias_1|\le C_s(|p_2-p_1|+E^\nu)\). Since \(\min_I\texp'>0\) and \(\log b_{0,1}/p_1\) is bounded, \eqref{eq:clock-difference} gives \((c\mathcal L_1-C_s)|p_2-p_1|\le C_s E^{a'}\) for some \(a'>0\). Since \(\mathcal L_1\ge\log(1/E)\), this yields \(\risk^O(E;s)=O_s(E^{a'}/\log(1/E))\).
+
+
+\subsection{Matching two finite trajectories below each compliance ceiling}\label{sec:box}
+To realize the spread in \eqref{eq:spread}, we choose a target on the return graph and hold the touchdown index fixed while varying the second trajectory.
+\begin{proof}[Proof of the lower bound]
+Fix \(z_1,z_2\in Z\), \(k_1,k_2\in\mathcal K\), and \((p,\theta)\) in the interior of \(I\times\Theta\). Choose \(F_\theta^{-1}(s)<D_*<s\) so the target outer touchdown and its successor straddle the stopping section, \(D_*<s<F_\theta(D_*)\). Set \(d_*=F_\theta^{-1}(D_*)\) for the inner target and let
+\[
+ L_j=\rho^{-j}\ph_\theta(D_*)/A_{\rm in},\qquad \eps_1=e^{-L_j}.
+\]
+Write \(b_i^0,\chi_i^0\) for the amplitudes and offsets at these central parameters. On the first run keep \(H_1,\eps_1\) fixed. With \(z_2\) and \(k_2\) fixed, set
+\[
+ \eps_2=e^{u-L_j},\qquad \eta_2=\theta+v/L_j,\qquad p_2=p+\Delta/L_j,
+ \qquad \iota_2\in[\iota_-,\iota_+] .
+\]
+The coordinate \(v\) here measures the rescaled damping change. Write \(\Pi_*=W_{\rm pk}(d_*,\theta)\). Let \(R_*(p,\theta;\iota)\) be \eqref{eq:ratio-G} at \(d_*,D_*\). Both choices of \(z_i\) give this same function since the graph profiles in \eqref{eq:quadrature} depend only on the base and damping. Choose
+\[
+ 2\Pi_*/3<\iota_-<\iota_1<\iota_+<5\Pi_*/6
+\]
+in one interval of regular levels. For \(w=d_*,D_*\), let \(J_w\) consist of the two reference values of \(W\) at slip arrest and force release. With \(\alpha_*=(d_*/D_*)^{3/2}\), choose \([\iota_-,\iota_+]\) disjoint from \(J_{d_*}\cup\alpha_*^{-1}J_{D_*}\). Then neither the inner level \(\iota\) nor the outer level \(\alpha_*\iota\) meets a junction of its contact. The bound on the level secants in Section~\ref{sec:realized} brackets \(R_*(p,\theta;\iota_1)\) between the ratios at the two ends.
+
+For each run take \(i_i=\iota_i\) and \(n_i=(p_i+1)/2\). Solving \eqref{eq:cascade-transfer} at the target \(d_*\) prescribes one physical depth, fixed from launch to stop,
+\begin{equation}
+ \delta_i=\eps_i^{\texp(p_i)}d_*^{3/(p_i+1)}
+                         (i_i/b_{0,i})^{1/n_i}.
+ \label{eq:matched-depth}
+\end{equation}
+If \(x_i,X_i\) are the actual inner and outer touchdown positions, the level at \(x_i\) is exactly \(\iota_i(d_*/x_i)^{3/2}\). Indeed \(n_i\texp(p_i)=p_i\). The \(\iota_i\) are positive and the amplitudes stay in \([b_-,b_+]\), so these physical depths lie in \((0,\bar\delta)\) for large \(j\).
+
+\paragraph{The indexed touchdowns and the stop.}
+At phase indices \(j-1,j,j+1\), respectively, the touchdown positions of each run satisfy
+\[
+ (d_{2+j},d_{3+j},d_{4+j})\ \longrightarrow\ (d_*,D_*,F_\theta(D_*))
+\]
+uniformly on each fixed box as \(j\to\infty\). Indeed, by \eqref{eq:forward-phase}, on the graph started at the actual \(d_3\) the outer phase tends to \(\ph_\theta(D_*)\) since \(\rho^j A_{\rm in}L_j=\ph_\theta(D_*)\), while the bounded entrance offsets \(\chi\) and the change \(u\) are multiplied by \(\rho^j\). At each neighbouring index the limiting phase is multiplied by \(\rho^{-1}\) or \(\rho\). The phases are invertible in log base and Lipschitz in damping on these positive bands.
+
+The log-position and velocity comparison \eqref{eq:orbit-discrepancy} includes this successor in the larger chart. The incoming arc precedes the section, the preparatory flights end at \(O(\eps_i^{3/8})\), and \(\dot d>1/2\) on the recurrent chart. The drift during the outer contact is \(O(\eps_i^{\texp(p_i)}X_i^{\wexp(p_i)})=o(1)\) on its positive band. Since \(D_*<s<F_\theta(D_*)\), first crossing is strictly in the following flight. The strict level margins persist at \(x_i,X_i\) by the uniform convergence of the positions and contact profiles. The finite trajectories depend continuously on the parameters up to each transverse crossing, so both durations vary continuously on the box for fixed large \(j\). The limiting quadratures are continuous even under independent changes in the two bases. Indeed, the graph and event maps are continuous, the level brackets are compact and transverse, and the weights are bounded on the retained intervals. Dominated convergence in fractional stage time applies.
+
+\paragraph{Four continuous residuals.}
+Write \(r_i=T_{x_i}/T_{X_i}\), \(u_c=(\chi_2^0-\chi_1^0)/A_{\rm in}\). The residuals of the finite trajectories are
+\begin{equation}\label{eq:box-residuals}
+\begin{aligned}
+ \mathcal R_1&=\rho^{-(j-1)}[\ph_\theta(x_2)-\ph_\theta(x_1)],\\
+ \mathcal R_2&=L_j\big[(X_2-F_\theta(x_2))/x_2^\rho-(X_1-F_\theta(x_1))/x_1^\rho\big],\\
+ \mathcal R_3&=\log(T_{X_2}/T_{X_1}),\qquad \mathcal R_4=\log(r_2/r_1).
+\end{aligned}
+\end{equation}
+Since \(\eps_i=e^{-L_j+O(1)}\), the return error remains \(o(1)\) after multiplication by \(L_j\). Uniformly on each fixed box, the phase estimate at index \(j-1\), the return residual at \(x_i\) and the two clock estimates \eqref{eq:cascade-clocks} therefore give
+\begin{align*}
+ \mathcal R_1&=-A_{\rm in}(u-u_c)+O_s(|v|)+o(1),\\
+ \mathcal R_2&= L_j [F_{\theta+v/L_j}(x_2)-F_\theta(x_2)]/x_2^\rho+o(1),\\
+ \mathcal R_3&=\texp(p)u-\texp'(p)\Delta+
+              \log[\mathcal A_2(\iota_2)/\mathcal A_1(\iota_1)]+o(1),\\
+ \mathcal R_4&=\log R_*(p,\theta;\iota_2)-\log R_*(p,\theta;\iota_1)+o(1),
+\end{align*}
+where \(\mathcal A_i(l)=(b_i^0)^{-t(p)}D_*^{\wexp(p)}M_{D_*}(p,\theta;(d_*/D_*)^{3/2}l)\). In \(\mathcal R_1\), evaluating the second phase at the central damping costs \(O_s(|v|)\) because \(\rho^{-(j-1)}/L_j\) is constant. In \(\mathcal R_3\), the factor \(-L_j\) on \(\texp(p_2)-\texp(p)\) produces the term \(-\texp'(p)\Delta\). The amplitude and the limiting clock factors on the shrinking material patch need only be continuous, since their logarithms have no such multiplier.
+
+Take \(|v|\le1\). The normalized return's negative damping secant gives strict opposite signs of \(\mathcal R_2\) on the two \(v\)-faces. Choose a fixed \(u\)-interval about \(u_c\) sufficiently wide to dominate the damping error in \(\mathcal R_1\), then a fixed \(\Delta\)-interval sufficiently wide to dominate the bounded terms in \(\mathcal R_3\). Here \(\texp'(p)>0\), and strict decrease of \(R_*\) gives the signs on the two level faces. In coordinates \((u,v,\Delta,\iota_2)\), each residual is positive on its lower face and negative on its upper face for large \(j\).
+
+Brouwer's theorem applied to \(x\mapsto\operatorname{proj}_{\rm box}(x+\mathcal R(x))\) gives a fixed point. On any face the corresponding residual points strictly into the box, so a fixed point must be interior and satisfy \(\mathcal R=0\). By injectivity of \(\ph_\theta\), the first residual gives \(x_2=x_1\). The second then gives \(X_2=X_1\). Equality of the outer durations and of the duration ratios gives equality of the inner durations as well. Both outer positions carry the prescribed index \(j\).
+
+\paragraph{Earlier penetrations.}
+At the chosen zero the two entries are complete because the section was crossed in the following flight. We check the whole list from launch. The compact energy sublevels during capture (Lemma~\ref{lem:capture}) bound every initial penetration by \(C\eps_i^2\), including for a launch in free gap. After capture the incoming tracking estimate keeps the scaled gap \(y/\eps_i^2\) within a bounded distance of the finite loaded equilibrium depth through the descending slip threshold (Appendix~\ref{sec:tracking}). The critical solution has bounded scaled gap through release and reopening, and the comparison up to \eqref{eq:firstout} preserves this bound on the physical trajectory. Relative to \eqref{eq:matched-depth}, these depths are \(O_s(\eps_i^{1/n_i})\).
+
+At the first signed recollision the slip and sliding mobility are \(O(\sqrt{\eps_i})\), and the inward normal speed is \(O(\eps_i)\). Thus the contact scaling \eqref{eq:scales} gives \(e=\eps_i^{1/4}\). The contact comparison through geometric exit bounds the scaled depth \(X\) (Lemmas~\ref{lem:compression} and~\ref{lem:twoevents}). Its penetration is at most \(C\eps_i^2 e^{-1/n_i}\), or \(O_s(\eps_i^{3/(4n_i)})\) times the detector depth. At every recurrent predecessor \(w\) from \(d_2\) onwards the same comparison gives the bound \(C\eps_i^{2-1/n_i}w^{3/(2n_i)}\). Its successor satisfies \(cw^{3/4}\le w^+\le x_i\le 2d_*\) for large \(j\). Since \(2-1/n_i=\texp(p_i)\), its peak divided by \(\delta_i\) is at most
+\[
+ C(w/d_*)^{3/(2n_i)}\le C s^{1/(p_++1)} .
+\]
+Here \(d_*<s\) and the chosen \(\iota_i\) are bounded away from zero uniformly in small \(s\). First fix \(s\) small enough for the recurrent bound to be less than one, then take \(j\) large for the two preparatory bounds. Each free flight has positive gap until first closing by \eqref{eq:concave}. Each designated level is strictly inside its peak and has a single inward and outward crossing as in Section~\ref{sec:model}. Hence the two matched visits exhaust the two lists, with every flag clear.
+
+\paragraph{The exponent gap below a prescribed ceiling.}
+At a common zero the strict damping secant in \(\mathcal R_2\) gives \(v=o(1)\). Then \(\mathcal R_1=0\) gives \(u\to u_c\), and strict decrease in \(\mathcal R_4\) gives \(\iota_2\to\iota_1\). In \(\mathcal R_3\) the graph times now have the same limit. Using \(\texp/\texp'=p(p+1)\) and \(t(p)=\texp(p)/p\) gives
+\[
+ L_j(p_2-p)\longrightarrow
+ p(p+1)\big[(\chi_2^0-\chi_1^0)/A_{\rm in}-(\log b_2^0-\log b_1^0)/p\big].
+\]
+
+It remains to pass from individual compliance sequences to every small ceiling. As \(D_*\) varies over its strict interval, \(\ph_\theta(D_*)/A_{\rm in}\) fills \((c,c/\rho)\), \(c=\ph_\theta(s)/A_{\rm in}\). Take the \(N\) geometric midpoints \(c\rho^{-(m+1/2)/N}\), \(0\le m<N\). The corresponding log compliances, in increasing order, are
+\[
+ L_{j,m}=c\rho^{-j-(m+1/2)/N},\qquad
+ L_{j,m+1}/L_{j,m}=\rho^{-1/N},\qquad L_{j,N}=L_{j+1,0}.
+\] For this finite set of targets, both compliances are at most \(E\) if we take the first \(L_j\) above \(\log(1/E)+\sup|\log(\eps_2/\eps_1)|\). Their limiting coefficient in \eqref{eq:compat} is independent of the target. Both runs belong to the same observation class, so \eqref{eq:risk-cascade} contributes at least half their absolute exponent gap. The scaled minimax error thus has liminf at least \(\tfrac12\rho^{1/N}\) times the absolute gap coefficient for these \((z_i,k_i)\) at \((p,\theta)\). Letting \(N\to\infty\) and approximating maximizing boundary pairs \((p,\theta)\in I\times\Theta\) by interior ones at fixed \((z_i,k_i)\), we obtain the claimed limit from continuity of the product parametrization and \eqref{eq:risk-cascade}.
+\end{proof}
+
+\paragraph{Positive spread at fixed elastic amplitude.}
+For homogeneous laws over \(I\times\Theta\) at fixed amplitude \(b_*\), a nontrivial drive window \(\mathcal K\) gives positive spread. Fix the material and vary \(k\). To see what stays fixed at the first exit, write \((Y,V,U)=(y/\eps^2,v/\eps,u/\eps)\) in the critical scaling. In penetration the scaled load is \(L=[f(-Y)-g(-Y)V]_+\). In shifted fast time \(s_{\rm cr}\), the limiting inlet equations \eqref{eq:critical} are
+\[
+ Y'=V,\quad V'=\mu B(G)\Delta_\Phi(U)L,\quad
+ U'=d_T+[-h_G+\mu A(G)\Delta_\Phi(U)]L.
+\]
+The incoming condition is \((Y,V,U+\gamma_*s_{\rm cr})\to(-f^{-1}(\ell),0,0)\) as \(s_{\rm cr}\to-\infty\). The coefficients and this condition depend only on the fixed mechanics, friction profile and material. Hence the unique normalized solution has the same speed \(q_{\rm in}=V_L>0\) at its first force release for every \(k\). Free opening preserves that limiting speed up to zero gap.
+
+The first flight still depends on \(k\) through \(\mob_k=ak/\gamma_*\). Its scaled gap is \(q_{\rm in}t-\ell\mob_k t^2/2-\cjet t^3/6\), so its positive root \(T_f\) satisfies
+\[
+ \cjet T_f^2+3\ell\mob_k T_f=6q_{\rm in}.
+\]
+Both terms on the left increase with \(T_f>0\), and the left side increases with \(k\) at fixed \(T_f\). Thus \(T_f\) decreases strictly with \(k\). At recollision let \(\minlet,S,Q\) be the limiting sliding mobility, slip and inward normal speed in units of \(\sqrt\eps,\sqrt\eps,\eps\), respectively. Integrating the free rates \(-a,d_T\) and taking the negative derivative of the scaled gap at its root gives
+\[
+ \minlet=\mob_k-aT_f,\qquad S=d_TT_f,\qquad
+ Q=T_f(\ell\mob_k/2+\cjet T_f/3).
+\]
+The limiting compression has \(V_c=-Q+\minlet I_c\) at impulse \(I_c\), so its arrest depth satisfies \(W^2/4=QI_c-\minlet I_c^2/2\) at \(I_c=S/h\), where \(h=h_G\). Rebound from this depth gives the scaled exit speed \(R=\eRG(\eta)W/2\) by \eqref{eq:eR}. Substitution yields
+\[
+ \frac{R^2}{\eRG(\eta)^2}
+ =\frac{QS}{h}-\frac{\minlet S^2}{2h^2}
+ =\frac{d_T(h\ell-d_T)}{2h^2}\mob_k T_f^2
+   +\left(\frac{\cjet d_T}{3h}+\frac{a d_T^2}{2h^2}\right)T_f^3 .
+\]
+Now \(h\ell-d_T=\gamma_*\), and the flight equation gives \(\ell\mob_k T_f=2q_{\rm in}-\cjet T_f^2/3\). Eliminating \(\mob_k\) gives
+\[
+ \frac{R^2}{\eRG(\eta)^2}
+ =\frac{d_T\gamma_*q_{\rm in}}{h^2\ell}\,T_f+
+ \left(\frac{{\cjet}d_T(h\ell+d_T)}{6h^2\ell}
+          +\frac{a d_T^2}{2h^2}\right)T_f^3 .
+\]
+Both coefficients are positive. Hence \(R\) and \(C_2=\sqrt{6R/\cjet}\) decrease strictly. By \eqref{eq:offset} the offset \(\chi\) increases with \(k\) at fixed material. The two endpoints of \(\mathcal K\) therefore give distinct values of \(\bias\) in \eqref{eq:spread} at the same \((P,\eta,b_0)\), so \(\mathcal D>0\).

@@ -1,0 +1,43 @@
+\usepackage[a4paper,left=26mm,right=26mm,top=24mm,bottom=24mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,mathtools,array}
+\usepackage{enumitem,tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage[hidelinks]{hyperref}
+\InputIfFileExists{glyphtounicode-cmex.tex}{}{}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\ph}{\mathcal S}
+\newcommand{\HH}{\mathcal H}
+\newcommand{\R}{\mathbb R}
+\newcommand{\risk}{\mathfrak R}
+\newcommand{\mob}{\mathfrak m}
+\newcommand{\inlet}{\ell_{\rm in}}
+\newcommand{\errv}{\mathbf e}
+\newcommand{\texp}{\gamma_t}
+\newcommand{\wexp}{\gamma_d}
+\newcommand{\bias}{\mathcal B}
+\newcommand{\rate}{\mathfrak a}
+\newcommand{\nerror}{E_{\rm n}}
+\newcommand{\xscale}{X_{\rm sc}}
+\newcommand{\minlet}{\lambda_{\rm m}}
+\newcommand{\cjet}{c_G}
+\newcommand{\sigmast}{\sigma_{\rm st}}
+\newcommand{\sigmaG}{\sigma_G}
+\newcommand{\eRG}{e_{R,G}}
+\newcommand{\kappae}{\kappa_{\rm e}}
+\newcommand{\kappav}{\kappa_{\rm v}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\papertitle}{Identifying a contact-law exponent from the last two impacts of a cascade}
+\newcommand{\authorinfo}{Haibo Lu\\[2pt]\small Shanghai Institute of Technology}
+\hypersetup{pdfauthor={Haibo Lu},pdfdisplaydoctitle}
+\numberwithin{equation}{section}
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{1.5em}
+\setlist[enumerate]{leftmargin=*,label=\textup{(\roman*)}}

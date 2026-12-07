@@ -1,0 +1,259 @@
+\section{From the prescribed orbit to release after capture}\label{sec:entry}
+The rigid orbit approaches \(G\) with finite load. After capture onto the loaded branch, the speed at force release on the critical passage depends on the law at finite constitutive depth. To find that speed we first compare the compliant and rigid approaches at equal boundary mobility. Lemma~\ref{lem:auto-jam} gives the charts for this comparison and for the subsequent flight.
+
+\begin{lemma}[Coordinates at jam]\label{lem:auto-jam}
+\textup{(i)} \(\sigmast>0\), and \(h_G>0,\ 0<B(G)/(\mu A(G))<1\).
+\textup{(ii)} In the state \((\phi,y,\omega,v)\), both \((\mob_{\rm b},b,y,v)\) and \((d,u_0,y,v)\) are local coordinates. Here \(\mob_{\rm b}=\mob(\phi,0)\) and \(\dot d=d'(\phi)\omega>1/2\) in a small chart.
+\end{lemma}
+\begin{proof}
+\textup{(i)} The Gram determinant \(AC-B^2=(\det[Q_T,Q_N])^2/\det\mathsf M_{\rm m}\) is positive. At \(G\), \(C=\mu B\), so \(h_G=A\sigmaG/B\) and \(B/(\mu A)=1-\sigmaG/C\in(0,1)\).
+
+\textup{(ii)} At \(G\), \(\mob_\phi\omega^*=-a\) and \(b_\omega Q_s^\omega=a\beta\), since the normal component of \(Q_s\) vanishes there. Thus \(\mob_\phi,b_\omega\ne0\). Independence of the two contact gradients gives \(\partial_\omega u_0=Q_T^{\mathsf T}\partial_\phi q\ne0\) along the boundary at \(G\), where \(Q_N^{\mathsf T}\partial_\phi q=0\). These are the two required nonzero minors. Along the motion \(\dot d(G)=1\).
+\end{proof}
+
+\subsection{Fixed-arc capture and the weak rigid coordinate}
+We first compare the compliant preparation with the rigid sliding orbit at a fixed positive mobility. In the chart of Lemma~\ref{lem:auto-jam}(ii) write \(\varpi=b/\mob_{\rm b}\). The analytic rigid branch \(\bar\varpi\) through \((0,-\ell)\) is constructed in Appendix~\ref{sec:tracking}. For a point with \(\mob_{\rm b}>0\), follow the rigid orbit through \((\mob_{\rm b},\varpi)\) toward jam. Its rigid orbit label (the weak-trace coordinate) \(\mathcal C(\mob_{\rm b},\varpi)\) is the limit of \(\mob_{\rm b}^{1-\beta}(\varpi-\bar\varpi)\) along this orbit. At fixed positive mobility this label varies smoothly with \(\varpi\).
+
+\begin{lemma}[Capture on a fixed incoming arc]\label{lem:capture}
+On a compact part of the positive-mobility incoming orbit, the frozen normal motion has a unique forward continuation from each finite preparation. A compact set of preparations enters a common attracting neighborhood of the loaded equilibrium in bounded fast time. At a later fixed section \(\mob_i>0\), the slowly varying motion has normal tracking error \(O(\varepsilon)\) and its weak-trace coordinate differs from the rigid one by \(O(\varepsilon)\).
+\end{lemma}
+\begin{proof}
+Use fast time $t/\varepsilon$, $Y=y/\varepsilon^2$, $V=v/\varepsilon$. Freeze $\mob>0$, $b=-\mob\ell_f<0$ on the incoming rigid orbit. With $x=(-Y)_+$, the frozen normal subsystem has $Y'=V$, $V'=\mob(L-\ell_f)$. Its proper Lyapunov function is
+
+\[
+\mathcal E=\frac{V^2}{2\mob}+\int_0^x f(z)\,\mathrm dz+\ell_fY .
+\]
+
+On active penetration its derivative is $-g(x)V^2$. On clipped penetration ($x>0$ with $L=0$, hence $V\ge f(x)/g(x)>0$) it is $-f(x)V<0$, and on a free arc it is zero. No free orbit can remain free with $Y''=-\mob\ell_f<0$. In strict penetration the only invariant zero-dissipation set is the equilibrium $N_*=(-x_*,0)$ with $f(x_*)=\ell_f$. Its linearization is Hurwitz since $f'(x_*),g(x_*)>0$. Compact sublevels and the invariance principle give a common finite fast time to enter a fixed local attracting neighborhood for each compact preparation set and compact fixed positive-$\mob$ subarc. To see the uniformity, each frozen initial state enters an interior stable sublevel in finite time and finitely many neighborhoods cover the compact family.
+
+At transverse surface crossings use \(Y\) as independent variable, with \(|V|\) bounded below. The equations are locally uniformly Lipschitz in the other variables. At \(Y=V=0\) the normal acceleration is strictly negative in a neighborhood. In elapsed fast time \(t_f\), every continuation has \(-Y\asymp t_f^2,\ -V\asymp t_f\). At the same \(t_f>0\), take \(x\) between the two depths \(-Y_1(t_f)\) and \(-Y_2(t_f)\). Holding either solution's velocity \(V\) fixed gives \(\lvert\partial_x(x^{n-1}V)\rvert=(n-1)x^{n-2}|V|\le C t_f^{2n-3}\), integrable at zero because \(n=(P+1)/2>1\). Continuity gives existence, Gronwall gives uniqueness, and local concavity excludes accumulating surface switches. The same arguments apply on finite fast intervals in the slowly varying field. Bounded equicontinuous solutions converge to the unique frozen solution there, including at tangencies.
+
+\smallskip\noindent\emph{Returning to the moving equilibrium.} During that finite time the slow mechanical variables change by $O(\varepsilon)$. On the remaining fixed arc the moving equilibrium is uniformly exponentially attracting, up to an $O(\varepsilon)$ normal error. One may use the positive solution of the frozen Lyapunov equation for its Hurwitz linearization on this compact arc. Its slow variation contributes $O(\varepsilon)$ to the fast energy derivative. Here the force, $\dot \mob$ and $\frac{\mathrm d}{\mathrm dt}(b/\mob)$ stay bounded, since $\mob$ stays bounded below. Integrated normal and friction defects in the slow field are $O(\varepsilon)$, including the initial transient. Choose $\mob_i>0$ after a positive physical travel time, small enough for the estimates below. Both the normal tracking error and the error in the rigid orbit label at $\mob_i$ are $O(\varepsilon)$.
+\end{proof}
+
+\subsection{Tracking on the degenerating incoming arc}\label{sec:tracking}
+Starting from the errors at the fixed section in Lemma~\ref{lem:capture}, we track the normal displacement and velocity and the drift of \(\mathcal C\) until slip reaches its descending threshold. As mobility tends to zero the normal damping weakens, and the sensitivity of the orbit label to \(\varpi\) increases.
+To bound the drift of the rigid orbit label we need its derivative with respect to \(\varpi=b/\mob_{\rm b}\) at equal boundary mobility. Set \(\mob_{\rm b}(\phi)=\mob(\phi,0)\), \(\varpi=b/\mob_{\rm b}\) and \(\Delta\mob(\phi,y)=\mob(\phi,y)-\mob_{\rm b}(\phi)\). The three mechanical coefficients are
+\[
+ A_1=F_0\mob_{\rm b}=\mob_\phi(\phi,0)\omega,\quad A_2=F_0 b,\quad
+ A_3=-Q_s b=-b_\omega Q_s^\omega-b_v\mob(\phi,y).
+\]
+In the boundary chart \((\mob_{\rm b},b)\), write
+\(\alpha_j(\mob_{\rm b},\mob_{\rm b}\varpi)=A_j|_{y=v=0}\) for their restrictions. Since \(\mob_{\rm b}\) depends only on \(\phi\), the physical derivative \(\dot\mob_{\rm b}=A_1\) carries no \(L\)-term or off-boundary \(v\)-term. Along the rigid arc \(L=-b/\mob_{\rm b}=-\varpi\), \(F=\dot\varpi_{\rm rig}=\{\alpha_2+(\alpha_3-\alpha_1)\varpi\}/\mob_{\rm b}\) and \(\mathcal D_{\rm r}=\alpha_1\partial_{\mob_{\rm b}}+F\partial_\varpi\). Taking boundary mobility as the independent variable gives the rigid scalar equation
+\[
+ \mob_{\rm b}\varpi_{\mob_{\rm b}}=\mathcal V_{\rm r}(\mob_{\rm b},\varpi)
+ =\mob_{\rm b} F/\alpha_1,\qquad \mathcal V_{\rm r}(0,\varpi)=(\beta-1)(\varpi+\ell)
+\]
+by \eqref{eq:jet}. Write \(w=\varpi+\ell\). Then
+\[
+\mob_{\rm b}w_{\mob_{\rm b}}-(\beta-1)w
+  =\mob_{\rm b}A(\mob_{\rm b},w),
+\]
+with \(A\) analytic near \((0,0)\). For \(r>0\), use the absolutely summable norm
+\(\|w\|_r=\sum_{m\ge1}|w_m|r^m\) on series with zero constant coefficient. Since \(2<\beta<5/2\),
+\(\inf_{m\ge1}|m-(\beta-1)|=\beta-2\). Choose a fixed analytic ball of radius \(R\) and a disk \(r\le r_0\) on which \(\|A(\cdot,w)\|_r\le M\) and \(A\) is \(L\)-Lipschitz in this norm. The map obtained by applying \([m\partial_m-(\beta-1)]^{-1}\) to \(mA(m,w)\) maps the ball into itself and has Lipschitz constant at most \(rL/(\beta-2)\), provided \(rM/(\beta-2)\le R\). Taking \(r\) smaller so that \(rL/(\beta-2)\le1/2\) proves the analytic branch and its uniqueness in this ball. Subtracting this branch gives
+\[
+ \mob_{\rm b}(\varpi-\bar\varpi)_{\mob_{\rm b}}=(\beta-1+\mob_{\rm b} A_0(\mob_{\rm b},\varpi-\bar\varpi))(\varpi-\bar\varpi)
+\]
+with \(A_0\) analytic. The coordinate \(\zeta=\mob_{\rm b}^{1-\beta}(\varpi-\bar\varpi)\) solves \(\zeta_{\mob_{\rm b}}=A_0(\mob_{\rm b},\mob_{\rm b}^{\beta-1}\zeta)\zeta\). Its value at zero is the rigid first integral \(\mathcal C\). Variation in that initial value has a uniformly bounded evolution and inverse on wedges \(0<\mob_{\rm b}\le\mob_i,\ |\zeta|\le Z_0\) for fixed \(Z_0\). In particular \(b=\mob_{\rm b}\bar\varpi+\mob_{\rm b}^\beta(C_1+O(\mob_{\rm b}))\) on the prescribed rigid orbit with label \(C_1\). Along this orbit the rigid scalar equation gives the derivatives of the expansion for \(b\) through order three with respect to \(\mob_{\rm b}\) at fixed label \(C_1\). Since \(\dot u_0\to-\gamma_*\) and \(\dot\mob_{\rm b}\to-a\), \(u_0=(\gamma_*/a)\mob_{\rm b}+O(\mob_{\rm b}^2)\). On such a wedge, differentiation of the branch expansion and of the scalar equation gives
+\[
+ F=\alpha_1\varpi_{\mob_{\rm b}}=O(1),\qquad
+ \mathcal D_{\rm r}F=O(\mob_{\rm b}^{\beta-3}),\qquad |D_{(\mob_{\rm b},\varpi)} F|\le C/\mob_{\rm b}.
+\]
+Differentiating the flow in \(\zeta\) gives \(|\partial_\varpi\mathcal C|\le C\mob_{\rm b}^{1-\beta}\) and \(|\partial_{\mathcal C}b|\le C\mob_{\rm b}^\beta\). Since \(\mathcal D_{\rm r}\mathcal C=0\), we also have \(|\partial_{\mob_{\rm b}}\mathcal C|_\varpi=|(F/\alpha_1)\partial_\varpi\mathcal C|\le C\mob_{\rm b}^{1-\beta}\). The discrepancy between the off-boundary and boundary coefficients contributes \(\Delta\mob\) and \(A_j-\alpha_j\) to the tracking estimate.
+
+\paragraph{Normal energy and the force defect.} For the normal equations take \(f,g\) of the actual law. Write \(f(x_*)=-\varpi\), \(K=f'(x_*)\), \(C_*=g(x_*)\). The quantities \(K,C_*\) are positive on a compact interval of positive indentation. To separate the drift of the loaded equilibrium from the tracking error, write \(N_*'=\dd N_*/\dd\varpi\) and choose \(G_1\) so that \(\mathsf A_{\rm n}G_1=\eps N_*'F\) and its linearized force \(\mathbf l_F G_1\) vanishes. Explicitly,
+\[
+\begin{gathered}
+N=(Y,V)=N_*+G_1+\errv,\qquad
+G_1=\varepsilon F(-C_*/K^2,1/K)^{\mathsf T},\qquad \mathbf l_F=(-K,-C_*),\\
+\mathsf A_{\rm n}=\begin{pmatrix}0&1\\-\mob_{\rm b} K&-\mob_{\rm b} C_*\end{pmatrix},\qquad
+S_{\mob_{\rm b}}=\begin{pmatrix}\mob_{\rm b} K&\mob_{\rm b} C_*/2\\ \mob_{\rm b} C_*/2&1\end{pmatrix},\qquad \nerror ^2=\errv^{\mathsf T}S_{\mob_{\rm b}}\errv.
+\end{gathered}
+\]
+
+Choose the logarithmic cutoff before using its residual bound. Fix \(c_{\log}>0\) so that
+\[
+ \alpha_\Phi\gamma_*c_{\log}>\frac{\beta+1}{2},
+ \qquad T=c_{\log}\log(1/\eps).
+\]
+For \(u/\eps\ge\gamma_*T\), use the uniform bound \(R_\Phi=C\exp(-\alpha_\Phi\gamma_*T)=O(\eps^{\alpha_\Phi\gamma_*c_{\log}})\) on \(\Delta_\Phi(u/\eps)\). In the tracking estimate \(D^+\) denotes the upper right derivative in physical time \(t\).
+
+\begin{lemma}[Tracking on the incoming arc]\label{lem:tracking}
+On a bounded wedge as above assume \(\mob_{\rm b}\ge h_0\sqrt\eps\), \(a/2\le-\dot\mob_{\rm b}\le2a\), strictly positive load and \(\nerror \le r_0\mob_{\rm b}\), with \(r_0\) sufficiently small. Up to the descending slip threshold \(u=\gamma_*\eps T\), the normal tracking error and the weak coordinate satisfy
+\begin{equation}
+\begin{aligned}
+ \varepsilon D^+\nerror &\le(-c_0\mob_{\rm b}+C_h\varepsilon/\mob_{\rm b})\nerror +C_h\varepsilon^2\mob_{\rm b}^{\beta-3}+C_hR_\Phi,\\
+ |\mathrm d\mathcal C/\mathrm d\mob_{\rm b}|&\le C_h(\varepsilon^2\mob_{\rm b}^{-\beta}+\mob_{\rm b}^{-\beta-1/2}\nerror +R_\Phi \mob_{\rm b}^{-\beta}).
+\end{aligned} \label{eq:energy}
+\end{equation}
+\end{lemma}
+\begin{proof}
+Multiplication verifies both identities for \(G_1\) and gives
+\[
+ \mathsf A_{\rm n}^{\mathsf T}S_{\mob_{\rm b}}+S_{\mob_{\rm b}}\mathsf A_{\rm n}
+ =-\mob_{\rm b} C_* S_{\mob_{\rm b}},\qquad
+ S_{\mob_{\rm b}}\asymp\operatorname{diag}(\mob_{\rm b},1).
+\]
+The velocity basis vector \(\mathbf n_2=(0,1)^{\mathsf T}\) has \(\|\mathbf n_2\|_{S_{\mob_{\rm b}}}=1\). In particular \(|\errv_Y|+|\mathbf l_F\errv|\le C\mob_{\rm b}^{-1/2}\nerror\), \(|\errv_V|\le C\nerror\). Write \(R_N\) for the Taylor remainder in \(L(N_*+z)=-\varpi+\mathbf l_F z+R_N(z)\) in strict contact. The quadratic coefficient on \(\mathbf l_F z=0\) is \((f''/2-g'K/g)z_Y^2\). It vanishes for the exact powers since \(f'\propto g^2\). A finite-depth modification can change this coefficient even at the equilibrium. Uniform Taylor bounds around \(x_*>0\) give
+\begin{equation}
+|R_N(G_1+\errv)|\le C\{\varepsilon^2+\varepsilon \mob_{\rm b}^{-1/2}\nerror +\mob_{\rm b}^{-1}\nerror ^2\}. \label{eq:taylor}
+\end{equation}
+The \(O(\eps^2)\) term retains the quadratic force defect of the correction \(G_1\).
+
+In physical variables \(y=\eps^2Y,\ v=\eps V\), the decomposition \(N=N_*+G_1+\errv\) gives
+\[
+ |y|\le C\eps^2(1+\mob_{\rm b}^{-1/2}\nerror),\qquad
+ |v|\le C(\eps^2+\eps\nerror),\qquad 0<L\le C .
+\] The displayed choice gives \(R_\Phi=O(\eps^{q_\Phi})\) for every \(q_\Phi<\alpha_\Phi\gamma_*c_{\log}\) before the descending threshold. The friction remainder in \(\dot b=A_2-A_3L+\mathcal T_b\) is
+\(\mathcal T_b=(b_\omega Q_\Phi^\omega+b_v\mu B)\Delta_\Phi(u/\eps)L=O(R_\Phi)\), where \(Q_\Phi^\omega\) is the contribution of \(\mathsf M_{\rm m}^{-1}\mu Q_T\) to \(\dot\omega\) in the boundary chart. With \(\dot\mob_{\rm b}=A_1\), differentiation of \(b/\mob_{\rm b}\) now gives
+\[
+\dot\varpi=\{A_2+(A_3-A_1)\varpi-A_3(\mathbf l_F\errv+R_N)+\mathcal T_b\}/\mob_{\rm b}.
+\]
+In the smooth chart \((\mob_{\rm b},b,y,v)\) of Lemma~\ref{lem:auto-jam}, each coefficient differs from its boundary restriction by
+\[
+ |A_j-\alpha_j|\le C(|y|+|v|)
+ \le C(\eps^2+\eps^2\mob_{\rm b}^{-1/2}\nerror+\eps\nerror).
+\]
+This includes the term \(b_v\mob(\phi,y)\) in \(-A_3\). Hence \(d_\eps:=\{A_2+(A_3-A_1)\varpi\}/\mob_{\rm b}\) satisfies
+\[
+ |d_\eps-F|\le C\mob_{\rm b}^{-1}(\eps^2+\eps\nerror),
+\]
+using \(\eps\mob_{\rm b}^{-1/2}\le C\) on \(\mob_{\rm b}\ge h_0\sqrt\eps\), and \(|\dot\varpi|\le C_h/\mob_{\rm b}\) before improving the tracking error. In the moving norm \(\nerror^2=\errv^{\mathsf T}S_{\mob_{\rm b}}\errv\), differentiation of \(S_{\mob_{\rm b}}\) contributes at most \(C_h\varepsilon \nerror /\mob_{\rm b}\) since its quadratic variation is bounded by \(C(|\dot\mob_{\rm b}|/\mob_{\rm b}+|\dot\varpi|)\nerror ^2\). The correction vector and its partial derivatives obey \(|G_1|\le C\varepsilon\), \(\|\partial_{\mob_{\rm b},\varpi}G_1\|_{S_{\mob_{\rm b}}}\le C\varepsilon/\mob_{\rm b}\), \(\|N_*'+\partial_\varpi G_1\|_{S_{\mob_{\rm b}}}\le C_h\sqrt{\mob_{\rm b}}\).
+
+Write \(\mathbf{c}=(-C_*/K^2,1/K)^{\mathsf T}\) and \(\mathcal T_v=\mu B\Delta_\Phi(u/\eps)L=O(R_\Phi)\). Since \(\eps\dot V=b+\mob(\phi,y)L+\mathcal T_v=\mob_{\rm b}(\mathbf l_F\errv+R_N)+\Delta\mob\,L+\mathcal T_v\) and \(\mathcal D_{\rm r} G_1=\eps\mathcal D_{\rm r}(\mathbf c F)\), differentiating \(N=N_*+G_1+\errv\) gives the exact error equation
+\begin{align*}
+ \eps\dot \errv={}&\mathsf A_{\rm n}\errv+\frac{\eps A_3}{\mob_{\rm b}}(N_*'+G_{1,\varpi})(\mathbf l_F\errv+R_N)
+ -\eps(N_*'+G_{1,\varpi})(d_\eps-F)\\
+ &-\eps G_{1,\mob_{\rm b}}(A_1-\alpha_1)-\eps^2\mathcal D_{\rm r}(\mathbf{c}\,F)+\mob_{\rm b} R_N \mathbf n_2
+ +\Delta\mob\,L\,\mathbf n_2+\mathcal T_v\mathbf n_2-\frac{\eps}{\mob_{\rm b}}(N_*'+G_{1,\varpi})\mathcal T_b .
+\end{align*}
+Since \(F=O(1)\), the smooth coefficient \(\mathbf c(\varpi)\) has bounded rigid derivative. Hence \(\mathcal D_{\rm r}F=O(\mob_{\rm b}^{\beta-3})\) gives \(\eps^2\mathcal D_{\rm r}(\mathbf c F)=O(\eps^2\mob_{\rm b}^{\beta-3})\), the forcing scale in \eqref{eq:energy}. The nonlinear force remainder enters through \(\mob_{\rm b} R_N \mathbf n_2\) and \(\varepsilon(A_3/\mob_{\rm b})(N_*'+\partial_\varpi G_1)R_N\), with norms bounded respectively by
+\[
+C(\mob_{\rm b}\varepsilon^2+\varepsilon\sqrt{\mob_{\rm b}}\,\nerror +\nerror ^2),\qquad
+C_h(\varepsilon^3\mob_{\rm b}^{-1/2}+\varepsilon^2\mob_{\rm b}^{-1}\nerror +\varepsilon \mob_{\rm b}^{-3/2}\nerror ^2).
+\]
+Put \(m=\mob_{\rm b}\). Group the terms from these two coefficients of \(R_N\) by their dependence on \(\nerror\). The terms independent of \(\nerror\), divided by the forcing scale \(\eps^2m^{\beta-3}\), have orders \(m^{4-\beta}\) and \(\eps m^{5/2-\beta}\), both bounded. The linear terms are \(O_h((\eps/m)\nerror)\). On the wedge \(\nerror\le r_0m\), the quadratic terms satisfy
+\[
+ \nerror^2\le r_0m\nerror,\qquad
+ \eps m^{-3/2}\nerror^2\le r_0\eps m^{-1/2}\nerror.
+\]
+The first is absorbed by dissipation for small \(r_0\), and the second is of linear feedback order \(O_h((\eps/m)\nerror)\). The off-boundary force has the same forcing and feedback bounds, since \(0<L\le C\) and
+\[
+ |\Delta\mob|L\le C\eps^2(1+m^{-1/2}\nerror)
+ \le C\eps^2m^{\beta-3}+C_h(\eps/m)\nerror .
+\]
+The \(\mathbf l_F\errv\) term contributes only \(C_h(\eps/m)\nerror\). For \(m\ge h_0\sqrt\eps\), the two off-boundary shifts satisfy
+\[
+\begin{aligned}
+ &\|\eps(N_*'+G_{1,\varpi})(d_\eps-F)\|_{S_m}
+       +\|\eps G_{1,\mob_{\rm b}}(A_1-\alpha_1)\|_{S_m}\\
+ &\quad\le C_h\{\eps^3m^{-1/2}+\eps^4m^{-1}
+           +(\eps^2m^{-1/2}+\eps^3m^{-1}+\eps^2m^{-1})\nerror\}\\
+ &\quad\le C_h\eps^2m^{\beta-3}+C_h(\eps/m)\nerror .
+\end{aligned}
+\]
+Here \(\eps m^{5/2-\beta}\le1\) since \(\beta<5/2\). The metric identity contributes \(-\mob_{\rm b}C_*\nerror/2\) to \(\eps D^+\nerror\) and the varying metric costs at most \(C_h\eps\nerror/\mob_{\rm b}\). Friction contributes \(O_h(R_\Phi)\). Thus the total forcing is \(O_h(\eps^2m^{\beta-3}+R_\Phi)\) and the linear feedback is \(O_h((\eps/m)\nerror)\). Absorbing the quadratic term in \(-m C_*\nerror/2\) gives the first inequality of \eqref{eq:energy}.
+
+For the rigid orbit label \(\mathcal C(\mob_{\rm b},\varpi)\), subtracting the rigid identity \(\alpha_1\partial_{\mob_{\rm b}}\mathcal C+F\partial_\varpi\mathcal C=0\) from \(\dot{\mathcal C}=(\partial_{\mob_{\rm b}}\mathcal C)\dot\mob_{\rm b}+(\partial_\varpi\mathcal C)\dot\varpi\) gives
+\[
+ \dot{\mathcal C}=(\partial_{\mob_{\rm b}}\mathcal C)(A_1-\alpha_1)+(\partial_\varpi\mathcal C)\left[(d_\eps-F)-\frac{A_3}{\mob_{\rm b}}(\mathbf l_F\errv+R_N)+\frac{\mathcal T_b}{\mob_{\rm b}}\right].
+\]
+The input bounds in this identity are
+\[
+\begin{aligned}
+ |\partial_{\mob_{\rm b}}\mathcal C|,\ |\partial_\varpi\mathcal C|&\le C m^{1-\beta},
+ & |A_1-\alpha_1|&\le C(\eps^2+\eps\nerror),\\
+ |d_\eps-F|&\le C m^{-1}(\eps^2+\eps\nerror),
+ & |\mathbf l_F\errv+R_N|&\le C(\eps^2+m^{-1/2}\nerror),
+\end{aligned}
+\]
+where \(m=\mob_{\rm b}\) and the last bound uses \(m^{-1}\nerror^2\le r_0\nerror\). Divide by \(|\dot m|\in[a/2,2a]\). Since \(m\ge h_0\sqrt\eps\), the term \(\eps m^{-\beta}\nerror\) is bounded by \(C_h m^{-\beta-1/2}\nerror\), giving the second inequality of \eqref{eq:energy}.
+\end{proof}
+
+\paragraph{Propagation to the slip threshold.} Choose \(K_L\) so that \(K_L^2\ge4C_h/c_0\). On \(m=\mob_{\rm b}\ge K_L\sqrt\eps\), \eqref{eq:energy} then gives
+\[
+ \eps D^+\nerror\le-\frac{c_0}{2}m\nerror
+       +C_h\eps^2m^{\beta-3}+C_hR_\Phi .
+\]
+Since \(-\dot m\in[a/2,2a]\), the decay factor in physical time has the upper bound
+\[
+ \exp\left[-\frac{c_0}{8a\eps}(m_i^2-m^2)\right].
+\]
+Integrating the forcing against this factor gives
+\[
+ \nerror(m)\le C\eps\exp\left[-\frac{c_0}{8a\eps}(m_i^2-m^2)\right]
+ +C\eps^2m^{\beta-4}+C\frac{R_\Phi}{m}.
+\]
+In the weak estimate the factor \(z^{-\beta-1/2}\) multiplies the strong tracking error \(\eps^2 z^{\beta-4}\), leaving \(\eps^2z^{-9/2}\). Its integral is \( (2/7)\eps^2(m^{-7/2}-m_i^{-7/2})=O(\eps^{1/4})\) at \(m=K_L\sqrt\eps\). The detuning leaves the slip positive above the threshold on this outer interval for sufficiently large \(K_L\). On the inner annulus \(h_0\sqrt\eps\le m\le K_L\sqrt\eps\), division of \eqref{eq:energy} by \(\eps\) gives a growth coefficient at most \(C_h/m\), whose integral is bounded by \( (2C_h/a)\log(K_L/h_0)\). The forcing terms contribute
+\[
+ \frac{2C_h\eps}{a}\int_{h_0\sqrt\eps}^{K_L\sqrt\eps}z^{\beta-3}\,\dd z
+ +\frac{2C_hR_\Phi}{a\sqrt\eps}
+ =O(\eps^{\beta/2})+O(\eps^{\alpha_\Phi\gamma_*c_{\log}-1/2}),
+\]
+and the first term at the annulus entrance is also \(O(\eps^{\beta/2})\). The choice of \(c_{\log}\) therefore gives \(\nerror=O(\eps^{\beta/2})\). Integrating the weak estimate on the same annulus gives \(\mathcal C-C_1=O(\eps^{1/4})\); the strong-error contribution is \(O(\eps^{1/4})\) and the residual contribution is smaller by the strict cutoff inequality. Thus \(\nerror/\mob_{\rm b}=o(1)\) and \(\mathcal C\) stays in the interior of a wedge chosen about the incoming orbit. The load tends to \(\ell>0\) and \(\dot\mob_{\rm b}\) to \(-a\) there. A first-exit argument therefore closes the wedge and positive-load hypotheses through the threshold.
+
+To compare slip at equal \(\mob_{\rm b}\), use the chart \((\mob_{\rm b},b,y,v)\) of Lemma~\ref{lem:auto-jam}(ii). On this annulus the orbit-label bound gives \(|b-b_{\rm rig}|\le C\mob_{\rm b}^\beta\eps^{1/4}\), while \(|y|+|v|=O(\eps^2)\) follows from \(G_1=O(\eps)\) and \(\nerror=O(\eps^{\beta/2})=o(\eps)\) since \(\beta>2\). Smoothness of \(u_0\) in the chart and the common detuning give a slip difference \(O(\eps^2+\mob_{\rm b}^\beta\eps^{1/4})=o(\eps)\). Throughout the annulus up to the threshold, \(L=\ell+O(\sqrt\eps)\) by~\eqref{eq:taylor} and the tracking bound. Equation~\eqref{eq:obs} then gives \(\dot u=-\gamma_*+O(\sqrt\eps)<0\). For \(h_0<ak_-/(2\gamma_*)\), the slip comparison brackets \(u=\gamma_*\eps T\) between the outer and inner edges of the annulus. The strict decrease of \(u\) gives a unique crossing. With \(\mob_{\rm stop}\) the detuned rigid slip zero, the boundary coordinate \(\mob_e=\mob_{\rm b}(\phi_e)\) at the actual threshold satisfies
+\[
+\mob_e=\mob_{\rm stop}+a\varepsilon T+o(\varepsilon),\quad
+\mob_{\rm stop}=(ak/\gamma_*)\sqrt\varepsilon+O(\varepsilon),\quad
+N_e=N_*(-\ell)+O(\sqrt\varepsilon),\quad V_e=O(\varepsilon).
+\]
+Here \(V_e\) denotes the fast normal velocity at the threshold. At this mobility the rigid slip has derivative \(\dd u_{\rm rig}/\dd\mob_{\rm b}=\gamma_*/a+O(\sqrt\varepsilon)\) along the prescribed orbit.
+
+\subsection{Critical release and the first geometric outlet}
+We start with the tracked data at the slip threshold and determine the speed and mobility at the first subsequent gap reopening. At the descending threshold \(t_e\) the scaled slip \(U=u/\eps\) equals \(\gamma_*T\). We shift fast time to \(s_{\rm cr}=(t-t_e)/\eps-T\) so that the incoming linear slip \(-\gamma_*s_{\rm cr}\) agrees with this value at \(t_e\). With $C_{\Phi}=\mu B(G)>0$ the limiting equations are
+
+\begin{equation}
+Y'=V,\qquad V'=C_{\Phi}\Delta_\Phi(U)L,\qquad
+U'=d_T+[-h(G)+\mu A(G)\Delta_\Phi(U)]L . \label{eq:critical}
+\end{equation}
+
+Primes denote differentiation in \(s_{\rm cr}\). The mechanical threshold at \(t_e\) corresponds to \(s_{\rm cr}=-T\) and \(U=\gamma_*T\), with \(N_e=N_*(-\ell)+O(\sqrt\eps)\) by the tracking estimate. As \(T=c_{\log}\log(1/\eps)\) tends to infinity, these data select the incoming normalization $(N,U+\gamma_*s_{\rm cr})\to(N_*(-\ell),0)$ as $s_{\rm cr}\to-\infty$.
+
+\smallskip\noindent\emph{Selecting the loaded orbit.} Let \(\mathsf I_-\) denote integration from \(-\infty\), set \(Y_*=-f^{-1}(\ell)\), and choose \(0<\omega<\kappa_\Phi:=\alpha_\Phi\gamma_*/2\). For a tail function \(V\), first obtain \(Y_V=Y_*+\mathsf I_-V\) and evaluate the normal load \(L_V=[f(-Y_V)-g(-Y_V)V]_+\). Then set
+\[
+ U_V=-\gamma_*s_{\rm cr}-h(G)\mathsf I_-(L_V-\ell)+\mu A(G)V/C_{\Phi}.
+\]
+Substituting \(U_V\) and \(L_V\) into \(\mathsf I_-[C_{\Phi}\Delta_\Phi(U_V)L_V]\) defines the map \(\mathcal T\) on \(V\). On \(s_{\rm cr}\le-R\), a ball \(\|V\|_\omega:=\sup e^{-\omega s_{\rm cr}}|V(s_{\rm cr})|\le M\) gives
+\[
+ |Y_V-Y_*|+|L_V-\ell|+|U_V+\gamma_*s_{\rm cr}|
+ \le C_*M(1+\omega^{-1})e^{\omega s_{\rm cr}}.
+\]
+For \(s_{\rm cr}\le-R\), the eventual choice of \(R\) below gives \(L_V\ge\ell/2\) and \(U_V\ge\gamma_*(-s_{\rm cr})/2\). Then \(\Delta_\Phi\) and \(\Delta_\Phi'\) are bounded by \(C_*e^{\kappa_\Phi s_{\rm cr}}\), and
+\[
+ \|\mathcal TV\|_\omega\le B_R:=\frac{C_*}{\kappa_\Phi-\omega}e^{-(\kappa_\Phi-\omega)R},
+ \qquad
+ \|\mathcal TV-\mathcal TW\|_\omega\le q_R\|V-W\|_\omega,
+\]
+where
+\[
+ q_R:=\frac{C_*(1+\omega^{-1})}{\kappa_\Phi-\omega}e^{-(\kappa_\Phi-\omega)R}.
+\]
+Taking \(M=2B_R\) and increasing \(R\) so that \(C_*M(1+\omega^{-1})e^{-\omega R}\le\min\{\ell/2,\gamma_*R/2\}\) and \(q_R\le1/2\) gives \(L_V\ge\ell/2>0\) and \(U_V\ge\gamma_*(-s_{\rm cr})/2\) on the ball. Thus \(\mathcal T\) is a self-map and a contraction, with constants uniform on the compact regular family. The defining integral improves the fixed point to \(|V(s_{\rm cr})|+|Y_V(s_{\rm cr})-Y_*|+|U_V(s_{\rm cr})+\gamma_*s_{\rm cr}|\le C e^{\kappa_\Phi s_{\rm cr}}\). A normalized solution has the same tail bound by integrating \(V'=C_{\Phi}\Delta_\Phi(U)L\), so it lies in this ball after the same increase of \(R\).
+
+\smallskip\noindent\emph{Crossing the force-release surface.} Before first release $U>0$ since at $U=0$ its derivative is $d_T+B(G)L>0$. Also $V'>0$. Put $J(x)=f(x)/g(x)$, which is strictly increasing and tends to zero at the surface. Persistence of positive force would drive $Y$ to zero with $V>0$, contradicting $J(-Y)>V$. Thus first release is finite, at positive depth and $V_L>0$. At this zero the derivative of the signed factor $J(-Y)-V$ is $-J'(-Y)V_L<0$.
+
+\smallskip\noindent\emph{Transferring release to the mechanical orbit.} Set \(\Delta_{\rm cr}=\sqrt\varepsilon+\varepsilon(1+T)\). The tail estimate above gives, at the cutoff \(s_{\rm cr}=-T\),
+\[
+ |Y(-T)-Y_*|+|V(-T)|+|U(-T)-\gamma_*T|\le C e^{-\kappa_\Phi T}.
+\]
+In the actual passage the two additional terms in \(V',U'\) are \(b+\mob(\phi,y) L+(\mu B-C_{\Phi})\Delta_\Phi(U)L\) and \((a_T-d_T)-(h-h(G))L+\mu(A-A(G))\Delta_\Phi(U)L\), where \(\mob(\phi,y)=\mob_{\rm b}(\phi)+O(\eps^2)\) and \(\mob_e=O(\Delta_{\rm cr})\). Compare the scaled mechanical state with the normalized critical solution from \(s_{\rm cr}=-T\) through the release bracket, stopping the comparison at the first exit from a fixed small tube around that solution. In this tube \(Y,V\) are bounded and the scaled slip remains within the tube radius of the critical slip at the same time. The two additional terms are \(O(\Delta_{\rm cr})\). Integrating the bounded physical force for physical time \(O(\varepsilon(1+T))\) preserves that mechanical bound. At \(t=t_e+\eps(s_{\rm cr}+T)\) the difference between the two states is
+\[
+ (e_Y,e_V,e_U)=(y/\eps^2,v/\eps,u/\eps)(t)-(Y,V,U)(s_{\rm cr}),
+\]
+so \(s_{\rm cr}=-T\) at the descending slip threshold \(t_e\). On \([-T,-R]\) the terms whose coefficients persist along the incoming tail give \(e_V'=0\), \(e_Y'=e_V\), \(e_U'=a_1(s_{\rm cr})e_Y+a_2(s_{\rm cr})e_V\) with bounded coefficients from the force. Their propagator from fast time \(\tau\) to \(s_{\rm cr}\) is bounded by \(C(1+s_{\rm cr}-\tau)^2\). The remaining difference coefficients are \(O(e^{\omega s_{\rm cr}})\) on the tail tube. In the weighted norm \(\sup |e(s_{\rm cr})|/(1+s_{\rm cr}+T)^2\), we can absorb the convolution term in Duhamel's formula because \(Ce^{-\omega R}\int_0^\infty(1+z)^2e^{-\omega z}\,\mathrm dz<1/2\). The uniform absolute error is at most
+
+\[
+C(1+T)^2(\sqrt\varepsilon+e^{-\kappa_\Phi T})+C\Delta_{\rm cr}(1+T)^3
+=O(\eps^{a_1})\quad\text{for every }0<a_1<\min\{1/2,\kappa_\Phi c_{\log}\}.
+\]
+
+\smallskip\noindent\emph{Locating the geometric outlet.} On the remaining fixed time interval, Gronwall's inequality bounds the state error. Take a fixed small time bracket around the critical orbit's first force release. Its signed factor \(J(-Y)-V\) has negative derivative there and is positive at the left endpoint and negative at the right. The state estimate preserves both endpoint signs for the mechanical orbit. At force release on this passage the mechanical orbit has \(v_L/\varepsilon\to q_{\rm in}>0\), the terminal \(V\) of \eqref{eq:critical}. Continue freely in the critical fast clock with \(V'=b=O(\sqrt\varepsilon)\) and \(x'=-V\). For \(x\ge x_L/2\) the derivative of \(J(x)-V\) stays negative since \(J'\) has a positive minimum on that compact interval. After that \(J(x)\le J(x_L/2)<J(x_L)\) with a fixed margin, while \(V=V_L+o(1)\). Consequently there is no reload up to the first \(y=0\) in bounded fast time. Integrating \(\dot\mob_{\rm b}=-a+O(\Delta_{\rm cr})\) cancels the \(a\varepsilon T\) in \(\mob_e\), and \(\dot b\) is bounded on this passage. At the actual geometric outlet (\(y_x=0\), so \(\mob_x=\mob_{\rm b}(\phi_x)=\mob(\phi_x,0)\)), with \(\inlet=\sqrt\varepsilon\) and \(\mob_k=ak/\gamma_*\), this proves
+
+\begin{equation}
+y_x=0,\quad \mob_x/\inlet\to \mob_k,\quad b_x/\inlet\to-\ell \mob_k,\quad
+v_x/\inlet^2\to q_{\rm in},\quad u_x=O(\varepsilon). \label{eq:firstout}
+\end{equation}
+
+The three limits have algebraically small errors. Indeed \(T=c_{\log}\log(1/\eps)\), and \(\mob_e-\mob_k\sqrt\eps=O(\eps(1+T))\), \(b_e+\ell\mob_e=O(\eps)\). The changes in these variables through the passage are \(O(\eps(1+T))\). On a regular family the common onset, compactness in \(C^3_{\rm loc}\), and \eqref{eq:reg-new} supply uniform fixed-arc capture and coefficient bounds on positive-depth intervals. The finite release bracket is transverse and its speed positive. Continuous dependence and a finite cover give common margins and a continuous \(q_{\rm in}>0\) bounded away from zero. The fixed preparation and material determine \(q_{\rm in}\) through \eqref{eq:critical}.

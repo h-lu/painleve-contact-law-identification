@@ -1,0 +1,32 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1.48cm,y=.67cm,font=\small,>=Stealth]
+  % Rounded values from Appendix F: the incoming excursion has no touchdown number.
+  \draw[thin,gray!55] (.50,2)--(6.65,2);
+  \draw[thin,gray!55] (.50,3)--(6.65,3);
+  \draw[dashed] (.50,1)--(6.65,1)
+     node[right,font=\scriptsize] {detector level};
+  \draw[thin] (.50,3.15)--(.50,0)--(6.65,0);
+  \foreach \y in {0,1,2,3}
+    \draw (.50,\y)--(.44,\y) node[left,font=\scriptsize] {\y};
+  \node[anchor=west,font=\scriptsize] at (.50,3.43) {Peak / depth};
+  \foreach \i/\a/\b in {1/.01989/.02060,2/.07535/.07670,3/.36851/.37077,4/1.18154/1.17954,5/2.70870/2.68941} {
+    \draw[black!75] ({\i-.11},0)--({\i-.11},\a);
+    \fill[black!75] ({\i-.11},\a) circle[radius=1.35pt];
+    \draw[black!75] ({\i+.11},0)--({\i+.11},\b);
+    \draw[black!75,fill=white] ({\i+.11},\b) +(-1.30pt,-1.30pt) rectangle +(1.30pt,1.30pt);
+  }
+  \node[below,font=\scriptsize,align=center] at (1,0) {incoming\\excursion};
+  \foreach \i in {2,3,4,5}
+    \node[below,font=\scriptsize] at (\i,0) {\pgfmathparse{int(\i-1)}\pgfmathresult};
+  \node[font=\scriptsize] at (3.50,-.97) {post-jam touchdown number};
+  \draw[densely dotted,gray!75] (5.73,0)--(5.73,2.67);
+  \node[anchor=west,align=left,font=\scriptsize] at (5.80,2.37) {stop in the\\following flight};
+  \fill[black!75] (3.18,3.43) circle[radius=1.35pt];
+  \node[anchor=west,font=\scriptsize] at (3.27,3.43) {launch 1, \(k=1\)};
+  \draw[black!75,fill=white] (4.95,3.43) +(-1.30pt,-1.30pt) rectangle +(1.30pt,1.30pt);
+  \node[anchor=west,font=\scriptsize] at (5.04,3.43) {launch 2, \(k=1.02\)};
+\end{tikzpicture}
+\caption{Two detector entries from four post-jam touchdowns in each numerical launch of Appendix~\ref{sec:numbers}. The markers show each excursion's peak divided by its own launch's detector depth. Only touchdowns~3 and~4 cross level~1; both visits end before the stop. Horizontal spacing represents order, not elapsed time. The two computed lists nearly match; Proposition~\ref{thm:counter} proves exact equality for the constructed pairs.}
+\label{fig:record-selection}
+\end{figure}

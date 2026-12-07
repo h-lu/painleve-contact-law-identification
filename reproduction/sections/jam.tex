@@ -1,0 +1,205 @@
+\section{A mechanical realization at dynamic jam}\label{sec:model}
+We verify the return and clock hypotheses of Theorem~\ref{thm:cascade} for a planar mechanism. A frictional contact can continue moving inward while its tangential slip is brought to rest. Near dynamic jam the normal acceleration per unit sliding load changes sign. Arresting the slip then stores more energy than the incoming normal kinetic energy alone would supply. This determines the power in the return and the change of detector level between successive contacts.
+
+\subsection{Mechanical data and the prescribed launch}
+In a planar mechanism with two configuration variables \(q\), let \(y(q)\) and \(x_t(q)\) be the normal gap and tangential coordinate, with independent gradients \(Q_N,Q_T\). In the guideway example one end of a rod moves vertically. At the other end \(y\) measures the gap above the horizontal substrate and \(x_t\) the position along it. For an analytic positive-definite mass matrix \(\mathsf M_{\rm m}\), analytic free force \(f_{\rm ext}(q,\dot q)\) and analytic contact coordinates, consider
+\begin{equation}
+ \mathsf M_{\rm m}\ddot q=f_{\rm ext}+(Q_N-\mu Q_T\Phi(u/\eps))L,\quad
+ v=\dot y,\quad u=u_0-r,\quad u_0=\dot x_t+U_*,\quad r=k\sqrt\eps.
+ \label{eq:mechanics}
+\end{equation}
+Here \(L\) is the unilateral normal load. The friction coefficient is \(\mu>0\), \(U_*\) is the critical substrate speed and \(0<k_-\le k\le k_+\). The substrate velocity in the \(x_t\) coordinate is \(-U_*+r\), so \(u\) is the relative slip and \(k\) sets the detuning \(r=k\sqrt\eps\). The friction width is \(\eps\). The fixed strictly increasing \(\Phi\in C^1_{\rm loc}(\R)\) has limits \(\pm1\) and \(\Phi(0)=0\). For large positive \(z\), \(1-\Phi(z)+z|\Phi'(z)|\le C e^{-\alpha_\Phi z}\) for some \(\alpha_\Phi>0\). Require \(\Phi'>0\) on a compact interval containing zero and all nearby sticking roots defined below in its interior.
+
+In the inverse-mass inner product let \(A=\langle Q_T,Q_T\rangle\), \(B=\langle Q_N,Q_T\rangle\), \(C=\langle Q_N,Q_N\rangle\). Denote the free accelerations of \(y,x_t\) by \(b,a_T\) (including their coordinate Hessian terms). Write
+\[
+ \mob=C-\mu B,\quad h=\mu A-B,\quad
+ \vartheta=B/A,\quad \sigmast=C-B^2/A,\quad \Delta_\Phi=1-\Phi .
+\]
+Here \(\mob\) and \(\sigmast\) are the sliding and sticking normal mobilities, respectively. Differentiating the two velocities gives the exact equations
+\begin{align}
+ \dot v&=b+[\mob+\mu B\Delta_\Phi(u/\eps)]L,\quad
+ \dot u=a_T+[-h+\mu A\Delta_\Phi(u/\eps)]L, \label{eq:obs}\\
+ \frac{\dd}{\dd t}(v-\vartheta u)&=b-\vartheta a_T-\dot\vartheta u+\sigmast L .
+ \label{eq:proj}
+\end{align}
+Choose a local configuration coordinate \(\phi\) complementary to the gap \(y\), and set \(\omega=\dot\phi\). In the boundary coordinates \((\phi,y,\omega,v)\), let \(F_0\) be the free field and \(Q_s\) the unit sliding-load contribution to the field (\(\Phi=1\)). For either field \(F\), \(Fb\) denotes the directional derivative of \(b\) along \(F\), and likewise for \(\mob\). At \(G=(\phi^*,0,\omega^*,0)\) suppose \(\mob=b=u_0=0\) and
+\begin{equation}
+ \begin{gathered}
+ a=-(F_0\mob)(G)>0,\quad \cjet=-(F_0b)(G)>0,\quad
+ (Q_s b)(G)=a\beta,\qquad 2<\beta<5/2,\\
+ d_T=a_T(G)>0,\quad \ell=\cjet/[a(\beta-1)],\quad
+ h_G=h(G),\quad \gamma_*=h_G\ell-d_T>0 .
+ \end{gathered}\label{eq:jet}
+\end{equation}
+Use \(d(\phi)=-\mob(\phi,0)/a\) as the position measured from jam. The stop is its first arrival at \(s\), and its values at the selected touchdowns are the observed positions \(d,D\). Its derivative at \(G\) along the motion is one. In the Case-III sliding approach of \cite[\S1.2]{nvc}, positive mobility and negative free normal acceleration vanish together. We restrict this regime by \eqref{eq:jet}. On the rigid boundary \(y=v=0\) write \(\mob_{\rm b}=\mob(\phi,0)>0\) and \(\varpi=b/\mob_{\rm b}\), so the sliding load is \(-\varpi\). Near \(G\), for bounded \(\varpi\), the jet gives \(\dot\mob_{\rm b}=-a+O(\mob_{\rm b})\) and \(\dot b=-\cjet-a\beta\varpi+O(\mob_{\rm b})\). Hence
+\[
+ \mob_{\rm b}\frac{\dd\varpi}{\dd\mob_{\rm b}}
+ =\frac{\dot b}{\dot\mob_{\rm b}}-\varpi
+ =(\beta-1)(\varpi+\ell)+O(\mob_{\rm b}).
+\]
+Fix one incoming sliding orbit in this sector. Since \(\beta>1\), integration toward \(\mob_{\rm b}=0\) gives \(\varpi\to-\ell\) (the orbit expansion is derived in Appendix~\ref{sec:tracking}). Thus the slip acceleration tends to \(d_T-h_G\ell=-\gamma_*<0\) as the orbit approaches jam. Since \(\dot\mob\to-a\) there, \(u_0\sim(\gamma_*/a)\mob\) as the incoming rigid orbit reaches \(G\). Subtracting \(k\sqrt\eps\) thus places the slip zero at leading mobility \((ak/\gamma_*)\sqrt\eps\). Take its initial point at a small \(\mob_0>0\), with \(u_0>0\) before jam. If its data at \(\mob_0\) are \((\phi_\nu,0,\omega_\nu,0)\), prescribe the same preparation in every comparison,
+\begin{equation}
+ (\phi,y,\omega,v)=(\phi_\nu,\eps^2Y_0,\omega_\nu,\eps V_0)
+ \qquad (Y_0,V_0\ \text{fixed and finite}).
+ \label{eq:launch}
+\end{equation}
+Write \(\sigmaG=\sigmast(G)\). The Gram determinant \(AC-B^2\) is positive. At \(G\), \(C=\mu B\), so \(\sigmast>0\), \(h_G=A\sigmaG/B>0\) and \(B/(\mu A)=1-\sigmaG/C\in(0,1)\). Thus the nearby sticking roots \(\Phi^{-1}(B/(\mu A))\) are well defined.
+
+For penetration \(x=-y/\eps^2>0\) the load is unilateral,
+\begin{equation}
+ L=[f(x)-g(x)v/\eps]_+,\qquad J=f/g .
+ \label{eq:law}
+\end{equation}
+Set \(L=0\) for \(y\ge0\). Assume \(f,g\in C^3(0,\infty)\) with \(f,g,f',J'>0\). Near zero the coefficients equal \(f_0(x)=A_e x^P,\ g_0(x)=B_e x^{(P-1)/2}\), with \(A_e,B_e>0\). Since \(P>1\), both coefficients vanish at the surface by continuity. The normalized material parameters are
+\[
+ n=(P+1)/2,\qquad b_0=\sqrt{2A_e/n},\qquad \eta=B_e/\sqrt{A_e(P+1)} .
+\]
+A \emph{regular family} \(\HH\) is compact in \(I\times[b_-,b_+]\times\Theta\) times \(C^3_{\rm loc}(0,\infty)^2\). All its laws share an onset interval \((0,x_{\rm on})\) of exact powers and constants \(R_0,\alpha,C_{\rm tail},\gamma_J>0\) with
+\begin{equation}
+ \sup_{x\ge R}(|f/f_0-1|+|g/g_0-1|)\le C_{\rm tail}R^{-\alpha}\ (R\ge R_0),
+ \qquad xJ'(x)/J(x)\ge\gamma_J\ (x\ge R_0).
+ \label{eq:reg-new}
+\end{equation}
+The coefficients may vary between the common onset interval and the power-law tail. The damping interval \(\Theta\Subset(0,\sqrt{2/\sigmaG})\) has nonempty interior. The dashpot power \((P-1)/2\) gives a damping parameter \(\eta\) independent of the indentation scale in the rebound equation.
+
+We number touchdowns starting with the first closing after the gap reopens to \(y=0,\ v>0\) on exit from near-jam sliding. Thus \(d_n\) denotes the position of the \(n\)th such touchdown, and \(D=d_{3+j}\) has outer index \(j\) regardless of earlier detector crossings. The proof locates the first recollision, where the sliding mobility can have either sign, and the recurrent contacts from touchdown 2 onward, where \(\mob=-ad_n<0\). The exponent \(A_{\rm in}\) describes the entrance scale \(d_3\asymp\eps^{A_{\rm in}}\), and \(\delta_{\rm b}\) the separation \(d/D\le C D^{\delta_{\rm b}}\).
+
+\begin{proposition}[Return and clocks after Case-III jam]\label{prop:jam}
+Fix the mechanism, friction profile and incoming preparation above, a regular family and a compact window \(\mathcal K\). At every sufficiently small fixed section, the strictly detected recurrent pairs satisfy \textup{(A1)--(A2)} with
+\[
+  (\rho,A_{\rm in},\delta_{\rm b})=(3/4,9/32,1/3),\qquad
+  (\kappae,\kappav)=(3,2).
+\]
+In particular Theorem~\ref{thm:cascade} applies to the prescribed mechanical launches.
+\end{proposition}
+
+\subsection{From slip arrest to the clocks at the stopping section}\label{sec:realized}
+We compare the true return with a reference graph that gives both inlet velocities from position. The indexed phase locates log compliance up to a launch-dependent offset.
+\begin{proof}[Proof of Proposition~\ref{prop:jam}]
+At a recurrent touchdown \(w\), write \(u=wS,\ v=-w^2Q\). At the first recurrent inlet \(w=d_2\), the leading terms as \(\eps\downarrow0\) come from the preceding flight. Its duration \(T\sim w\) since \(\dot d\to1\) and the launch position is \(o(w)\). Integrating \(\dot u\to d_T\) from slip \(o(w)\) gives \(u\sim d_Tw\). With \(\dot b\to-\cjet\) and initial \(b=o(T)\), the closing condition gives \(0=y(T)/T=v_x-\cjet T^2/6+o(T^2)\), where \(v_x\) is the launch speed. Thus \(v(T)=v_x-\cjet T^2/2+o(T^2)\sim-\cjet w^2/3\). Keeping the first remainders in this calculation, the estimates \eqref{eq:d2} give \(u=d_Tw+O(w^{4/3})\) and \(-v=(\cjet/3)w^2+O(w^{7/3})\). To track these two remainders from one inlet to the next, define \(\xi=(\xi_U,\xi_W)\) at base \(d=w\) by
+\begin{equation}
+ S=d_T(1+d^{1/3}\xi_U),\qquad Q=(\cjet/3)(1+d^{1/3}\xi_W).
+ \label{eq:fibres}
+\end{equation}
+For any bounded \(\xi\) we have \(S=d_T+O(w^{1/3})\) and \(Q=\cjet/3+O(w^{1/3})\). The sliding mobility is \(-aw\). In compression a normal impulse of order \(w\) removes slip of order \(w\) while the normal speed stays inward of order \(w^2\). To see the resulting depth, put \(e=\eps w^{-3/2}\), \(X=-y/(\eps^2 e^{-1/n})\), and \(W=b_0 X^n\). This square-root energy coordinate linearizes the active power-law stages, as in the scalar contact with dashpot power \((P-1)/2\) \cite{feng,fz}.
+
+In compression the scaled velocities are \(U=u/w\) and \(V_c=v/w^2\). The reference freezes the mobilities at touchdown and uses the homogeneous powers for the material law. In compression energy time \(\dd\tau=(\dd W/\dd X)\,\dd(t/t_c)\), with \(t_c=\eps^2e^{-1/n}/w^2\), write \(\sigma=\sqrt w\). The impulse in units of \(w\) satisfies \(I_c'=[W/2-\eta\sigma V_c]_+\), with \(W'=-V_c\), \(V_c'=-a I_c'\) and \(U'=-h(q_i)I_c'\) at inlet configuration \(q_i\). In the limiting system \(\sigma=0\) and \(h(q_i)=h_G\). Integrating from touchdown gives
+\[
+ U=S-h_G I_c,\qquad V_c=-Q-a I_c,\qquad
+ W^2/4=Q I_c+a I_c^2/2 .
+\]
+Arrest at \(I_c=S/h_G\) therefore occurs at a strictly positive scaled depth. The physical elastic energy there is of order
+\(\eps^2(e^{-1/n})^{P+1}=w^3\). The incoming normal kinetic energy is only of order \(w^4\).
+
+\emph{From arrest to the next impact.}
+At arrest the rebound velocity in units of \(w^{3/2}\) is \(V=\sqrt w\,V_c\). In the rebound energy time, formed with time unit \(\sqrt w\,t_c\), the frozen equations are \(W'=-V\), \(V'=\sigmast(q_i)[W/2-\eta V]_+\), with positive sticking mobility by \eqref{eq:proj}. The change of time unit occurs while \(V<0\). Maximum penetration occurs at \(V=0\), followed by force release and then reopening. In these coordinates both stage equations depend on the material only through \(\eta\). The frozen speed in Lemma~\ref{lem:can} and the physical exit estimate of Lemma~\ref{lem:twoevents} give an exit speed of \(w^{3/2}(q_*+o(1))\) as \(w,e\to0\) on the recurrent bases \(c_2\eps^{3/8}\le w\le d_0\) for fixed \(c_2>0\) and sufficiently small \(d_0\). More precisely, let \(e_R\) in \eqref{eq:eR} denote the frozen outlet speed at zero initial rebound velocity divided by \(\sqrt{2\sigmaG}\,W/2\), with \(W\) evaluated at arrest, and write \(\eRG(\theta)=\sqrt{2\sigmaG}\,e_R(\theta\sqrt{2\sigmaG})\). Then
+\[
+ q_*=\eRG(\eta)\sqrt{\frac{\cjet d_T}{3h_G}+\frac{a d_T^2}{2h_G^2}},\qquad
+ K_\eta=\sqrt{6q_*/\cjet}.
+\]
+The force vanishes at positive penetration. The outgoing speed here is evaluated after the remaining force-free opening has reached \(y=0\), a distinction also relevant in impact measurements \cite{sp}. Since \(\dot b(G)=-\cjet\) in flight, the leading gap on the \(w^{3/4}\) time scale, divided by \(w^{9/4}\), is \(q_*t-\cjet t^3/6\). Its positive root gives \(w^+\sim K_\eta w^{3/4}\), since \(\dot d(G)=1\). To identify the first closing, write \(T\) for time from an outlet of speed \(v_x>0\). The divided free gap satisfies
+\begin{equation}
+ D_y(T)=y(T)/T=v_x+T\int_0^1(1-\sigma_f)b(\sigma_f T)\,\dd\sigma_f,\qquad
+ D_y''(T)=\int_0^1\sigma_f^2\dot b(\sigma_f T)\,\dd\sigma_f<0.\label{eq:concave}
+\end{equation}
+Indeed \(D_y(T)=\int_0^1 v(\sigma_f T)\,\dd\sigma_f\) and \(\dot b<0\) in the flight chart. Thus the bracket for the positive root contains the first return to zero gap, with closing speed \(T D_y'(T)<0\).
+
+\paragraph{The return at positive touchdown positions.}
+At fixed \(s\), the observed positions stay positive as \(\eps\downarrow0\). We therefore retain \(\sigma=\sqrt d\) in the reference contact at each recurrent base \(d\). Write \(q_{\sqrt d}\) for the exit speed in rebound units of this frozen contact with inputs \((d,\xi,\eta)\). The map \(T_\eta(d,\xi)\) launches the exact free field from \((d,u_0,y,v)=(d,0,0,d^{3/2}q_{\sqrt d})\) and follows it to first closing at \(D\). At the reference inlet \(dS\) specifies \(u_0\), and at the physical inlet it specifies \(u=u_0-r\). In both cases \(-d^2Q\) specifies \(v\).
+
+To compute the next reference velocities, subtract \(d_T D\) from the terminal slip \(u_0\) and \((\cjet/3)D^2\) from \(-v\). By \eqref{eq:fibres} the divisors for these differences are \(d_T D^{4/3}\) and \((\cjet/3)D^{7/3}\). They have orders \(d\) and \(dD\), respectively, since \(D\asymp d^{3/4}\). In the second difference, eliminating the outlet speed by the closing condition \(y(T)=0\) cancels the leading term of order \(D^2\). With \(K=K_\eta\), \(\rho=3/4\), and \(b_d^*\) denoting the partial derivative of \(b\) at \(G\) in \(d\) at fixed \(u_0,y,v\), the resulting flight expansion \eqref{eq:freejets} gives
+\begin{equation}
+ D=Kd^{\rho}\{1+O(d^{1/4})\},\quad
+ \xi^+=\xi_*+O(d^{1/4}),\qquad
+ \xi_*=K^{-4/3}\left(-1,-2-\frac{3b_d^*}{2{\cjet}}\right),\label{eq:refjet}
+\end{equation}
+where both \(O(d^{1/4})\) remainders retain that order under \(d\partial_d\) and \(D_\xi\).
+To predict a touchdown from position alone we need a choice of both inlet velocities at every base that is preserved by the return. The base component on that invariant graph will be the predictor \(F_\eta\) used in the damping fit. For the leading map \(d\mapsto Kd^\rho\), the coordinate \(\log(K^4/d)\) is multiplied by \(\rho\), since \(4(1-\rho)=1\). We seek the corresponding phase for the full return. Parametrize the graph by \(\upsilon\), with one return taking \(\upsilon\) to \(\rho\upsilon\). Its position and velocity coordinates are
+\[
+ (x,z_f)=(\log(K^4/d),\xi-\xi_*)=
+ V(\upsilon)=(\upsilon+\alpha(\upsilon),\zeta(\upsilon)).
+\]
+In \((x,z_f)\) \eqref{eq:refjet} reads
+\[
+ T(x,z_f)=(\rho x+g_1(x,z_f),g_2(x,z_f)),\qquad
+ |g_1|+|g_2|+\|Dg_1\|+\|Dg_2\|\le Ce^{-x/4}.
+\]
+The corrections \(\alpha,\zeta\) must satisfy \(V(\upsilon)=T(V(\upsilon/\rho))\). At zero correction the right side differs from \((\upsilon,0)\) by \(O(e^{-\upsilon/(4\rho)})\). In the supremum norm weighted by \(e^{\upsilon/(4\rho)}\) on \(\upsilon\ge\upsilon_0\), evaluation of a correction at \(\upsilon/\rho\) gains a factor at most \(\exp[-\upsilon_0(1-\rho)/(4\rho^2)]\). Thus for large \(\upsilon_0\) substitution contracts a closed ball of radius larger than twice the weighted forcing bound. The differentiated iterates have the same weighted bound, since the additional factor \(1/\rho\) is absorbed by this gain. In particular \(\operatorname{Lip}(\alpha)<1\) after increasing \(\upsilon_0\).
+
+Inverting \(x=\upsilon+\alpha(\upsilon)\) gives a phase \(\upsilon=\ph_\eta(d)\) and the inlet velocities \(\xi_*+\zeta(\ph_\eta(d))\) at each base. Write \(F_\eta\) for the base return restricted to this graph. Since \(1/(4\rho)=1/3\), its phase satisfies
+\begin{equation}
+ \ph_\eta(F_\eta(d))=\rho\ph_\eta(d),\qquad
+ \ph_\eta(d)=\log(K^4/d)+O(d^{1/3}).\label{eq:phase}
+\end{equation}
+Here the identity applies whenever both bases are in the phase domain. The corrections to the phase and to the two inlet velocities are \(O(d^{1/3})\), also in local Lipschitz norm in \(\log d\). The inverse return adds \(\log(1/\rho)\) to \(\log\ph_\eta\), as in the translation coordinate constructed by Goncharuk and Kudryashov for a scalar return of power \(\Lambda>1\) toward zero \cite[Lemma~5 of the preprint]{gk}.
+
+The strict negative derivative of \(e_R\) on the compact damping range in \eqref{eq:eR-def} gives \(\min_\Theta(-K_\theta')>0\). Lemma~\ref{lem:graph-fit} bounds the damping secants of \(F_\theta(d)/d^\rho-K_\theta\) in magnitude by \(C(d^{1/4}+d^{1/3})\), and proves Lipschitz dependence of the phase and graph velocities in damping on compact positive bands. Reducing \(d_0\) therefore gives the negative damping secant required for the position fit.
+
+\paragraph{Comparison with the prescribed trajectory.}
+Let \(T_\eps\) follow a physical inlet through geometric opening to the next closing. On \(c_2\eps^{3/8}\le d\le d_0\), compare \(T_\eps\) and \(T_\eta\) at the same input in log position and the two coordinates \eqref{eq:fibres}. First hold the normalized physical exit speed \(q_{\rm act}=v_x/d^{3/2}\) fixed and compare the actual outlet with \((d,u_0,y,v)=(d,0,0,d^{3/2}q_{\rm act})\). The slip and base perturbations cost at most \(C(|r|+t_c+\eps(1+W_\eps))/d\) in the return coordinates, by \eqref{eq:actual-return}. Here \(u/\eps=W_\eps=m_1\log(1/\eps)\) is the descending slip threshold for the physical compression, with \(m_1\) fixed sufficiently large. Next hold \((d,u_0,y)=(d,0,0)\) fixed and vary only \(q\) in \((d,0,0,d^{3/2}q)\) from \(q_{\rm act}\) to \(q_{\sqrt d}\). The uniform Lipschitz bound \eqref{eq:qlip} for this flight bounds the change in all three outputs by \(C|q_{\rm act}-q_{\sqrt d}|\).
+
+On the recurrent strip \(e=\eps d^{-3/2}\le C\eps^{7/16}\). Using the indentation scale \(e^{-1/n}\) in \(x=-y/\eps^2\) and the tail bound \eqref{eq:reg-new} in the contact estimates \eqref{eq:modulus}--\eqref{eq:outbound} gives
+\[
+ |q_{\rm act}-q_{\sqrt d}|\le C\big[e^{2-1/n}+e(1+W_\eps)+e^{1/2}+e^{\alpha/(2n)}\big].
+\]
+Also \(t_c/d=e^{2-1/n}\), \(|r|/d\le C\eps^{1/8}\) and \(\eps/d\le C\eps^{5/8}\). Since \(n\) ranges over a compact interval, these two comparisons give \(\omega(\eps)=\sup\|T_\eps-T_\eta\|=O(\eps^\nu)\) for some \(\nu>0\).
+
+For the launch \eqref{eq:launch}, Lemma~\ref{lem:capture} first gives capture at positive mobility. The tracking estimate \eqref{eq:energy} and its propagation in Appendix~\ref{sec:tracking} follow the loaded motion to a slip threshold at mobility asymptotic to \((ak/\gamma_*)\sqrt\eps\). As the friction coefficient departs from its sliding value, the normal load falls to zero and the gap reopens. At this exit write \(v_x,b_x,\mob_x\) for the normal velocity, free normal acceleration and sliding mobility. Equation~\eqref{eq:firstout} gives \(v_x/\eps\to q_{\rm in}>0\), \(b_x/\sqrt\eps\to-\ell\mob_k\) and \(\mob_x/\sqrt\eps\to\mob_k=ak/\gamma_*\), all with algebraic errors.
+
+In units of \(\sqrt\eps\) for time, the first flight has limiting gap \(q_{\rm in}t-\ell\mob_k t^2/2-\cjet t^3/6\) in units of \(\eps^{3/2}\). At its positive root the slip, mobility and inward normal speed have units \(\sqrt\eps,\sqrt\eps,\eps\), respectively. Their limiting values in these units are \(S,\minlet,Q\), with \(S,Q>0\) and \(2h_GQ-\minlet S>0\) by Appendix~\ref{sec:firstflight}. Thus the slip arrests at positive penetration even for positive inlet mobility, and \eqref{eq:eR} gives an exit speed \(\eps^{3/4}(R+o(1))\), where \(R>0\) is the frozen exit speed at this first recollision. The second flight has limiting gap \(Rt-\cjet t^3/6\) in units of \(\eps^{9/8}\) on the \(\eps^{3/8}\) time scale. Both flight roots are transverse. The estimates at these roots in \eqref{eq:d2-rate} give \(d_2/\eps^{3/8}=C_2+O(\eps^{a_2})\), where \(C_2=\sqrt{6R/\cjet}\) and \(a_2>0\).
+
+Applying \eqref{eq:refjet} and the one-return error at \(d_2\) gives \(d_3/(K C_2^\rho\eps^{9/32})=1+O(\eps^{a_3})\) for some \(a_3>0\). Start the graph orbit at the \emph{actual} third base \(d_3\). There the initial discrepancy \(E_0^{\rm map}\) in log position and velocity coordinates is bounded by \(C(\omega(\eps)+d_2^{1/4}+d_3^{1/3})\). The base agrees exactly. The actual velocity coordinates are within \(O(\omega(\eps)+d_2^{1/4})\) of \(\xi_*\), and the graph correction is \(O(d_3^{1/3})\).
+
+In the \((x,z_f)\) chart the derivative of \(T\) has norm at most \(\lambda<1\) for large \(x\), by the bounds on \(Dg_1,Dg_2\). For the discrepancy after \(j\) returns we have \(E_{j+1}^{\rm map}\le\lambda E_j^{\rm map}+\omega(\eps)\), hence
+\begin{equation}\label{eq:orbit-discrepancy}
+ E_j^{\rm map}\le \lambda^j E_0^{\rm map}+\omega(\eps)/(1-\lambda),\qquad E_0^{\rm map}=o(1).
+\end{equation}
+In particular all these errors are algebraically small, uniformly in the number of returns. Both maps take \(d\) to a base between \(c_4d^\rho\) and \(c_5d^\rho\), with bounded updated velocities. Choose \(s\) so that inputs through \(2s\) and their first outputs lie in the charts. The small log discrepancy keeps the reference below \(2s\) for any actual input below \(s\), and the actual input below \(2s\) whenever the reference is below \(3s/2\). Thus the comparison includes the first overshoot on the continued orbit.
+
+To locate the selected bases, note that \(\dot d>1/2\) on the small chart by Lemma~\ref{lem:auto-jam}(ii). During contact the drift is \(O(t_c)=o(d)\), and up to the next touchdown the increasing position is at most \(c_5d^\rho\). The bound \(d^+\ge c_4 d^\rho\ge2d\) at small bases ensures that the orbit reaches the section. Tracing back from the stop across the last two completed contacts and a possible unfinished contact gives the lower endpoint \(s_-(s)>0\). The lower return bound gives \(d/D\le C D^{1/3}\). By \eqref{eq:orbit-discrepancy} and the Lipschitz graph, the physical inlet velocities at the observed \(d\) differ algebraically little from the graph velocities at that same \(d\). One more return, using \(\omega(\eps)\) and the Lipschitz reference map, gives \(|D-F_\eta(d)|/d^\rho\le C_s\eps^\nu\), reducing \(\nu>0\) as needed.
+
+When the outer touchdown index is known, its phase also measures log compliance up to a launch-dependent offset. Section~\ref{sec:matching-new} uses this relation to compare runs with hidden depths. For a material law \(H\in\HH\) and detuning parameter \(k\), the coefficient \(C_2=C_2(H,k)\) comes from the second flight. Substituting \(d_3\) in \eqref{eq:phase} gives the entrance offset
+\begin{equation}
+ \chi(H,k)=3\log K_\eta-\rho\log C_2(H,k).
+ \label{eq:offset}
+\end{equation}
+It is bounded and continuous because the preparatory roots are transverse on the compact data. Iteration of the graph phase and \eqref{eq:orbit-discrepancy} give at the actual inlets, after reducing positive exponents,
+\begin{equation}\label{eq:forward-phase}
+ \ph_\eta(d_{3+j})=\rho^j\{A_{\rm in}\log(1/\eps)+\chi+O(\eps^{a_3})\}
+                         +O(\eps^\nu),\qquad A_{\rm in}=9/32 .
+\end{equation}
+On the positive terminal band the phase stays between positive constants. Hence \(\rho^{-j}\asymp_s\log(1/\eps)\). By \eqref{eq:observed-return} and the damping secant, \(|\widehat\eta-\eta|\le C_s\eps^\nu\) and the phase is Lipschitz in damping on this band. Transporting the error back to index zero costs only \(O_s(\eps^\nu\log(1/\eps))\), which is algebraic. Thus at \(D=d_{3+j}\), for both \(\theta=\eta\) and \(\theta=\widehat\eta\),
+\begin{equation}
+ \rho^{-j}\ph_\theta(D)=A_{\rm in}\mathcal L+\chi(H,k)+O_s(\eps^{\nu_\varphi}),
+ \qquad \nu_\varphi>0 . \label{eq:cascade-phase}
+\end{equation}
+The same argument works at every fixed predecessor with its own index.
+
+\paragraph{The detector clocks on the actual terminal band.}
+The penetration unit is \(a_y=\eps^{\texp(P)}w^{3/(P+1)}\). Compression takes time of order \(a_y/w^2\), rebound of order \(a_y/w^{3/2}\). If \(W_c,W_b\) denote the two graph profiles in their energy times \(\tau\), the factor in \eqref{eq:ratio-G} is
+\begin{equation}
+ M_w(p,\theta;i)=t(p)\left[
+ \int_{W_c>i} W_c^{t(p)-1}\,\dd\tau+
+ \sqrt w\int_{W_b>i} W_b^{t(p)-1}\,\dd\tau\right].
+ \label{eq:quadrature}
+\end{equation}
+Here \(W_c\) runs from touchdown to slip arrest, and \(W_b\) includes force-free opening up to geometric exit. The change from scaled depth to \(W=b_0X^n\) gives the time weight \(t(p)b_0^{-t(p)}W^{t(p)-1}\). Thus \(b_0^{-t(p)}\) multiplies the physical clock, while the transfer \(\alpha=(d/D)^{3/2}\) is independent of \(p,b_0,\eps\).
+
+Put \(\mathsf M_w(x)=M_w(p,\theta;x^{1/t(p)})\). Away from the peak and the levels at slip arrest and force release the time weight cancels the level Jacobian. With stage weights \(\lambda_c=1,\lambda_b=\sqrt w\),
+\begin{equation}
+ -\mathsf M_w'(x)=\sum_{\ell=c,b}\ \sum_{W_\ell(\tau)=x^{1/t(p)}}
+                         \frac{\lambda_\ell}{|W_\ell'(\tau)|}.
+\label{eq:clock-speeds}\end{equation}
+The inward crossing contributes a term bounded below throughout the level range. In compression \(W_c'=-V_c\) is bounded above, and on the inward rebound branch \(|W_b'|\le\sqrt w\,|V_c(\tau_a)|\), where \(\tau_a\) is the arrest time in compression. At low levels both crossings are transverse with speeds bounded away from zero, and a positive part of the compression time remains. Since \(d/D\le C D^{1/3}\), the outer level \(\alpha i\) lies in this low range for every \(i\le C_{\rm pk}\) at small \(s\). Writing \(r_\alpha=\alpha^{t(p)}\), the quotient rule gives
+\[
+ -\frac{\dd}{\dd x}\frac{\mathsf M_d(x)}{\mathsf M_D(r_\alpha x)}
+ \ge c-Cr_\alpha\ge c/2 .
+\]
+Continuity across the stage junctions and at the peak gives the secant bound for \(R\) after multiplication by \((d/D)^{\wexp(p)}\).
+
+On the fixed terminal band \eqref{eq:orbit-discrepancy} controls both inlet velocities. The contact estimates through geometric opening then bound the errors in normalized depth \(b_0^{1/n}X\) and in elapsed stage times by \(h_{\rm cl}=O_s(\eps^{a_4})\) for some \(a_4>0\) (Appendix~\ref{sec:trim}). Lemma~\ref{lem:trim-new} bounds the crossing-time shift by \(O_s(h_{\rm cl})\) on transverse branches and by \(O_s(\sqrt{h_{\rm cl}})\) at the quadratic turn, using reference depths on either side of the measured level. Near this turn the true rebound has strictly positive normal acceleration, since the slip has relaxed to a range where the normal mobility is positive and the load is bounded below in rebound units. Away from the turn the velocity has the sign of its reference branch. Hence a strictly detected contact has just one visit, including for a level between the true and reference peaks.
+
+The peak error is algebraic. Clipping the inner prediction to zero duration at the reference peak therefore preserves an absolute time error, and the outer time stays positive in its own units. Dividing by the outer time and taking its logarithm gives \eqref{eq:cascade-clocks} with \((\kappae,\kappav)=(3,2)\). Lemma~\ref{lem:trim-new} supplies the uniform exponent derivative bounds and the H\"older bound in damping with exponent \(\min\{1/2,t(p_+)\}\). The transferred outer clock and \(b_0\) lie between positive constants independent of small \(s\), giving the final bound of \textup{(A2)(iii)}.
+\end{proof}
+
+In the vertical-guideway example of Appendix~\ref{sec:numbers}, a unit rod joins two unit masses. The upper mass moves vertically, and the lower tip contacts the moving substrate \cite{lbn,nvc}. At the parameter values in Appendix~\ref{sec:numbers}, \eqref{eq:jet} holds with \(\beta=7/3\), \(\sigmaG=1/2\), \(d_T=13/27\) and \(\gamma_*=49879/25200>0\). The same appendix follows one launch with \(P=3\) and fits the exponent at zero and positive depth.

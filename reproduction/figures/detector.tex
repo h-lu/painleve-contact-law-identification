@@ -1,0 +1,47 @@
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=.96cm,y=.79cm,>=Stealth,font=\small]
+ \draw[->,thin] (.5,-2.0)--(.5,1.03) node[left] {\(y\)};
+ \draw[->,thin] (.35,0)--(14.8,0) node[below] {\(t\)};
+ \node[left] at (.46,0) {\(0\)};
+ \draw[dashed] (.5,-.80)--(13.8,-.80);
+ \node[left] at (.47,-.80) {\(-\delta\)};
+ % Each schematic excursion has a long inward branch, active rebound to force release,
+ % and a linear force-free opening segment to geometric exit.
+ \draw[line width=.9pt] (.68,.53) .. controls (.84,.31) and (1.03,.14) .. (1.3,0);
+ \newcommand{\drawcontact}[6]{%
+    \pgfmathsetmacro{\W}{(#3-#2)*(2*#6)/(1+#6*#6)}%
+    \pgfmathsetmacro{\trel}{#2+#6*\W}%
+    \pgfmathsetmacro{\yrel}{-#4*(1-#6*#6)}%
+    \draw[line width=.9pt,domain=#1:#2,samples=33] plot (\x,{-#4*(1-((\x-#2)/(#2-#1))^2)});
+    \draw[line width=.9pt,domain=#2:\trel,samples=24] plot (\x,{-#4*(1-((\x-#2)/\W)^2)});
+    \draw[line width=.9pt] (\trel,\yrel)--(#3,0);
+    \fill (\trel,\yrel) +(-1.8pt,-1.8pt) rectangle +(1.8pt,1.8pt);
+    \pgfmathsetmacro{\crossin}{#2-(#2-#1)*sqrt(1-.80/#4)}
+    \coordinate (#5in) at (\crossin,-.80);
+    \pgfmathparse{abs(\yrel)>.80 ? 1 : 0}
+    \ifnum\pgfmathresult=1
+      \pgfmathsetmacro{\crossout}{#3-(#3-\trel)*(0.80/abs(\yrel))}
+    \else
+      \pgfmathsetmacro{\crossout}{#2+\W*sqrt(1-.80/#4)}
+    \fi
+    \coordinate (#5out) at (\crossout,-.80);}
+ \drawcontact{1.3}{4.7}{5.6}{.90}{inner}{.72}
+ \draw[line width=.9pt] (5.6,0) .. controls (5.97,.74) and (6.93,.70) .. (7.3,0);
+ \drawcontact{7.3}{9.23}{9.94}{1.80}{outer}{.55}
+ \draw[line width=.9pt] (9.94,0) .. controls (10.17,1.16) and (12.22,1.38) .. (13.55,.43);
+ \foreach \x in {1.3,7.3}\fill (\x,0) circle (1.6pt);
+ \node[above right,inner sep=2pt] at (1.3,0) {\(d\)};
+ \node[above right,inner sep=2pt] at (7.3,0) {\(D\)};
+ \draw[densely dotted] (13.55,-.92)--(13.55,1.02); \fill (13.55,.43) circle(1.5pt);
+ \node[above,inner sep=1pt] at (13.55,1.02) {stop at section \(s\)};
+ \coordinate (durationline) at (0,-2.15);
+ \foreach \mark in {innerin,innerout,outerin,outerout}{
+   \draw[densely dotted] (\mark)--(\mark |- durationline);
+   \filldraw[fill=white,line width=.65pt] (\mark) circle (1.7pt);}
+ \draw[<->] (innerin |- durationline)--node[below] {\(T_d(\delta)\)} (innerout |- durationline);
+ \draw[<->] (outerin |- durationline)--node[below] {\(T_D(\delta)\)} (outerout |- durationline);
+\end{tikzpicture}
+\caption{Signed gap versus time. Dots at zero gap mark touchdowns at positions \(d,D\), and the vertical stop line marks first arrival at position \(s\). Open circles mark threshold crossings and squares mark force release. At the depth shown, the inner visit ends before release and the outer visit continues into force-free opening.}
+\label{fig:protocol}
+\end{figure}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the preprint."
+title: "Identifying a contact-law exponent from the last two impacts of a cascade"
+type: software
+authors:
+  - family-names: Lu
+    given-names: Haibo
+    affiliation: Shanghai Institute of Technology
+    orcid: "https://orcid.org/0009-0000-2717-5968"
+date-released: "2026-12-07"
+version: 1.0.0
+repository-code: "https://github.com/h-lu/painleve-contact-law-identification"
+keywords: [Painlevé paradox, compliant contact, impact cascades, inverse problems, parameter identification, dynamic jam]
+preferred-citation:
+  type: unpublished
+  title: "Identifying a contact-law exponent from the last two impacts of a cascade"
+  authors:
+    - family-names: Lu
+      given-names: Haibo
+      orcid: "https://orcid.org/0009-0000-2717-5968"
+  year: 2026
+  url: "https://github.com/h-lu/painleve-contact-law-identification"

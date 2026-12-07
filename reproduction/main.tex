@@ -1,0 +1,34 @@
+\documentclass[11pt]{article}
+\input{preamble}
+\hypersetup{pdftitle={\papertitle},pdfauthor={Haibo Lu}}
+\title{Identifying a contact-law exponent\\from the last two impacts of a cascade}
+\author{\authorinfo\\[-1pt]\small ORCID \href{https://orcid.org/0009-0000-2717-5968}{0009-0000-2717-5968}\quad\textbar\quad December 7, 2026}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Can the last two impacts completed before a prescribed stop identify an elastic contact-law exponent? When both cross one fixed detector depth, we record their touchdown positions and durations below that level. With exact readings at known depth and unknown compliance \(\varepsilon\le E\), we use uniform estimates of successive touchdown positions and visit durations on compact families to bound the worst-case error by a power of \(E\), even at zero depth or for barely detected impacts. We verify these estimates near planar dynamic jam, where slip arrest drives a three-quarter-power return in position. At different hidden positive depths, we construct runs with distinct exponents and identical lists of excursions below their respective levels. In each matched run, the list from launch to stop contains only the two selected impacts' positions and durations, while both runs share the post-jam touchdown number of the later impact. For homogeneous laws with independent exponent and damping, fixed amplitude and substrate-speed detuning \(k\sqrt{\varepsilon}\) with varying \(k\), the sharp error has order \(1/\log(1/E)\) even when that number is also given.
+\end{abstract}
+
+\noindent\textbf{Keywords}\quad Parameter identification, impact cascades, dynamic jam, compliant contact\\
+\textbf{Mathematics Subject Classification}\quad 34A55, 34E15, 70F40, 37N15
+
+\input{sections/measurement}
+\input{sections/identification}
+\input{sections/jam}
+\input{sections/equal-count}
+\appendix
+\input{sections/hypotheses}
+\input{support/incoming}
+\input{support/contact}
+\input{support/return}
+\input{support/clocks}
+\input{support/calculations}
+\section*{Declarations}
+\noindent\emph{Funding and competing interests.} No funding was received for this research or the preparation of the manuscript. The author declares no competing interests.
+
+\smallskip\noindent\emph{Data availability.} The accompanying source includes the programs and parameters for the finite-compliance calculations in Appendix~\ref{sec:numbers}.
+
+\smallskip\noindent\emph{Use of AI tools.} The author used OpenAI GPT-6.2 (via Codex) to assist with drafting and revision, checking mathematical arguments, developing reproducibility code, and internal review and verification. Google Gemini 4 Carbon High (via Antigravity) assisted with language editing in an earlier revision. The author assumes full responsibility for the content.
+\input{bibliography}
+\end{document}

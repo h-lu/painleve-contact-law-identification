@@ -1,0 +1,121 @@
+\section{The velocity and duration of a compliant contact}\label{sec:contact}
+The flight from the geometric outlet \eqref{eq:firstout} supplies the inlet data for the first recollision in Appendix~\ref{sec:firstflight}. Here we calculate the contact duration and exit speed for given inlet data, which we can then use at that recollision and at each recurrent touchdown. Write \(\inlet>0\) for the mechanical length scale at touchdown. The first recollision can have either sign of sliding mobility. The comparison below is uniform on compact sets of data
+\begin{equation}
+ \begin{gathered}
+ y_i=0,\qquad \mob_i=\minlet\inlet,\qquad v_i=-\inlet^2 Q,\qquad u_i=\inlet S,\\
+ Q,S,h_i>0,\qquad 2h_iQ-\minlet S>0,\qquad h_i=h(q_i).
+ \end{gathered}
+ \label{eq:signed}
+\end{equation}
+The state is \(O(\inlet)\) from \(G\), \(|r|\le C\inlet\), \(0<\eps\le C_0\inlet^2\).
+The first signed recollision uses \(\inlet=\sqrt\eps\), whereas a recurrent touchdown at \(w\) uses \(\inlet=w,\ \minlet=-a\). Put
+\begin{gather}
+ \sigma=\sqrt\inlet,\quad e=\eps\inlet^{-3/2},\quad \xscale=e^{-1/n},
+ \quad a_y=\eps^2\xscale,\quad X=-y/a_y,\nonumber\\
+ t_c=a_y/\inlet^2=\inlet e^{2-1/n},\qquad
+ t_b=a_y/\inlet^{3/2}=\sigma t_c=\eps e^{1-1/n},\qquad
+ \kappa_n=t_c/\inlet . \label{eq:scales}
+\end{gather}
+The speeds are \(V_c=v/\inlet^2,\ U=u/\inlet\) in compression and \(V=v/\inlet^{3/2}\) in rebound. Native times \(s_c,s_b\) are elapsed time in units \(t_c,t_b\).
+
+\subsection{Frozen stages and first events}\label{sec:reference}
+With homogeneous coefficients, \(Z(X)=b_0X^n\) gives \(A_e=nb_0^2/2\), \(B_e=nb_0\eta\). In energy time \(\dd\tau=Z'(X)\dd s_\alpha\), with \(\alpha=c\) in compression and \(\alpha=b\) in rebound, the frozen equations for \(W=Z(X)\) are
+\begin{align}
+ W'&=-V_c,\qquad V_c'=\minlet[W/2-\eta\sigma V_c]_+,\quad
+ U'=-h_i[W/2-\eta\sigma V_c]_+ ,\label{eq:canC}\\
+ W'&=-V,\qquad V'=\sigma_{{\rm st},i}[W/2-\eta V]_+,\qquad
+ \sigma_{{\rm st},i}=\sigmast(q_i)>0. \label{eq:canB}
+\end{align}
+Compression starts at \((0,-Q,S)\). When \(U\) first reaches zero, rebound begins at the same \(W\) with \(V=\sigma V_c\). After the first equality \(W/2=\eta V\) during rebound, the contact opens at constant \(V=q_\sigma\) until \(W=0\). The time bounds below use \(t_c\) up to arrest and \(t_b\) from arrest through geometric exit.
+
+\begin{lemma}[Frozen exit speed]\label{lem:can}
+For small \(\inlet\) the first arrest is transverse at positive depth, with positive force up to arrest in strict penetration. The first rebound force zero is transverse at positive depth and positive speed. The elapsed native times through geometric exit are uniformly bounded. The outlet speed \(q_\sigma\) is smooth on the compact admissible input sets, up to \(\sigma=0\) from the right, and
+\begin{equation}
+ q_0=\sqrt{2\sigma_{{\rm st},i}}\,
+ e_R(\eta\sqrt{2\sigma_{{\rm st},i}})
+ \sqrt{QS/h_i-\minlet S^2/(2h_i^2)} .
+ \label{eq:eR}
+\end{equation}
+\end{lemma}
+\begin{proof}
+At \(\sigma=0\), put \(I_c'=[W/2]_+\). Then \(U=S-h_iI_c\), \(V_c=-Q+\minlet I_c\) and \(W^2/4=QI_c-\minlet I_c^2/2>0\) for \(0<I_c\le S/h_i\). The first arrest occurs in finite time since \(W'(0)=Q>0\) and the impulse derivative is positive after onset. It has \(U'<0\). At small \(\sigma\ge0\), \(V_c<-Q/2\) on an initial interval, so the active linear extension of \eqref{eq:canC} agrees with the reference. Positive force on the remaining compact interval and the transverse arrest persist.
+
+For rebound set \(c_i=\sqrt{2\sigma_{{\rm st},i}}\), \(z=V/(c_iW)\), \(\theta_R=\eta c_i\), the restitution argument at this inlet. In time \(c_i\tau\), \(z'=\mathsf R_{\theta_R}(z)=z^2+1/4-\theta_R z/2\), and \(\dd\log W/\dd z=-z/\mathsf R_{\theta_R}(z)\). The initial \(z=O(\sigma)\) and \(\mathsf R_{\theta_R}>0\) up to first release \(z_L=1/(2\theta_R)>0\). The integral stays finite, so \(W_L>0,\ V_L>0\). The derivative in energy time of the signed release test \(W/2-\eta V\) equals \(-V_L/2\) there. Free opening then gives \(W'=-V_L\) until exit. By linearity and the arrest depth at \(\sigma=0\), the speed is \eqref{eq:eR} with
+\begin{equation}
+ e_R(\theta_R)=2z_L\exp\!\left[-\int_0^{z_L}\frac{z\,\dd z}{\mathsf R_{\theta_R}(z)}\right],
+ \qquad
+ (\log e_R)'=-\int_0^{z_L}\frac{z^2\,\dd z}{2\mathsf R_{\theta_R}(z)^2}<0 .
+ \label{eq:eR-def}
+\end{equation}
+The endpoint terms cancel since \(\mathsf R_{\theta_R}(z_L)=z_L^2\). Matrix exponentials on the active intervals and the implicit function theorem at both transverse events give smooth \(q_\sigma\), including bounded mixed derivatives with respect to damping and the independent inputs. Finally \(\dd s_\alpha=t(P)b_0^{-t(P)}W^{t(P)-1}\dd\tau\). The onset \(W=Q\tau+O(\tau^2)\) and final linear opening make both endpoint singularities integrable uniformly.
+\end{proof}
+
+\subsection{Comparison up to geometric exit}
+Take a compact set of inlet data satisfying \eqref{eq:signed}, with state \(O(\inlet)\) from \(G\), \(|r|\le C\inlet\) and \(0<\eps\le C_0\inlet^2\). Lemmas~\ref{lem:compression} and~\ref{lem:twoevents} compare the actual and frozen motions on successive stages. The actual compression ends at the descending slip threshold \(u/\eps=W_\eps\), where \(W_\eps=m_1\log(1/\eps)\) and \(m_1\) is sufficiently large. Write
+\[
+ \alpha_0(R)=\sup_{x\ge R}\left(|f(x)/f_0(x)-1|+|g(x)/g_0(x)-1|\right).
+\]
+There is a constant \(C\) such that, with
+\begin{equation}
+ E_\eps(\inlet)=\kappa_n+e(1+W_\eps)+{\xscale}^{-n/2}+\alpha_0(\sqrt {\xscale}), \label{eq:modulus}
+\end{equation}
+the first geometric outlet from this inlet satisfies
+\begin{equation}
+ \begin{gathered}
+ t_x-t_i=O(t_c),\qquad \mob_x=\minlet\inlet+O(t_c),\qquad |u_x|\le C\eps(1+W_\eps),\\
+ y_x=0,\qquad v_x=\inlet^{3/2}\{q_\sigma+O(E_\eps(\inlet))\}.
+ \end{gathered}\label{eq:outbound}
+\end{equation}
+Compare the times from inlet to this slip threshold and from reference inlet to arrest (\(U=0\)) in units of \(t_c\). From those events to force release, and from release to geometric exit, use \(t_b\) for both comparisons. Each of the three differences of scaled durations is \(O(E_\eps(\inlet))\). Uniformity extends to \(\inlet\to0\) under \(\eps\le C_0\inlet^2\). On a regular family all bounds are uniform by \eqref{eq:reg-new} and compactness on positive-depth intervals.
+
+\begin{lemma}[Compression up to slip arrest]\label{lem:compression}
+For the signed inlets above, the first descending crossing \(u/\eps=W_\eps\) occurs inside loaded penetration. Its elapsed compression time in units \(t_c\), its contact-scaled depth \(X\), and its inherited rebound speed \(V\) differ from their reference values at \(U=0\) by \(O(E_\eps(\inlet))\).
+\end{lemma}
+\begin{proof}
+In \(s_c\) the scaled force is \(\widehat\Lambda_\sigma=[{\xscale}^{1-2n}f({\xscale}X)-\sigma {\xscale}^{1-n}g({\xscale}X)V_c]_+\). For the homogeneous law this becomes \(\Lambda_\sigma(X,V_c)=[A_e X^{2n-1}-\sigma B_e X^{n-1}V_c]_+\). From \eqref{eq:obs},
+\begin{align*}
+ X'&=-V_c,\\
+ V_c'&=(\mob/\inlet)\widehat\Lambda_\sigma+
+ (t_c/\inlet^2)b+(\mu B/\inlet)\Delta_\Phi(u/\eps)\widehat\Lambda_\sigma,\\
+ U'&=(t_c/\inlet)a_T-h\widehat\Lambda_\sigma+\mu A \Delta_\Phi(u/\eps)\widehat\Lambda_\sigma .
+\end{align*}
+On a bounded interval of compression time the normal impulse is \(O(\inlet)\) as long as the state is in a bounded scaled box. The complete force direction in \eqref{eq:mechanics} is bounded. Thus the velocities change by \(O(\inlet)\), the configuration by \(O(t_c)\), \(b=O(\inlet)\), \(y=O(\inlet t_c)\), and \(\mob-\minlet\inlet,h-h_i,\sigmast(q)-\sigma_{{\rm st},i}=O(t_c)\). Before the descending threshold the friction correction divided by \(\inlet\) is \(O(\kappa_n)\) by exponential saturation and the lower bound on \(\inlet\). The perturbations of the frozen equations with the actual scaled force are therefore \(O(\kappa_n)\).
+
+Initially \(V_c<-Q/2\) on a common short bracket. Boundedness of the scaled force follows from the globally bounded ratios \(f/f_0,g/g_0\) and \(n\ge1\). Use \(X\) as the independent variable and integrate \(\dd s_c/\dd X=-1/V_c\). Up to a fixed small \(X_1>0\),
+\begin{equation}
+ \int_0^{X_1}|\widehat\Lambda_\sigma(X,V_c)-\Lambda_\sigma(X,V_c)|\,\dd X
+ \le C\{{\xscale}^{-n}+\sigma {\xscale}^{-n/2}+\alpha_0(\sqrt {\xscale})\}.\label{eq:onset-tail}
+\end{equation}
+Indeed \(X\le {\xscale}^{-1/2}\) contributes at most the integral of \(C(X^{2n-1}+\sigma X^{n-1})\). On the rest both relative errors are bounded by \(\alpha_0(\sqrt {\xscale})\). The positive-part operation is Lipschitz. At fixed \(X\) the homogeneous equations divided by the inward speed are uniformly Lipschitz in the other state variables as \(|V_c|>Q/2\). Gronwall's inequality with the integral error \eqref{eq:onset-tail} therefore bounds the differences in both the state and the elapsed time \(s_c\) at \(X_1\). Throughout this prefix the actual force is positive in strict penetration.
+
+On the remaining compression interval the reference stays at \(X\ge c_1>0\), through any velocity reversal for \(\minlet>0\). On a compact tube about it the actual force differs from the homogeneous force at the same state by \(O(\alpha_0(\sqrt {\xscale}))\), since \(c_1{\xscale}/2\ge\sqrt {\xscale}\) eventually. Use the Lipschitz constant of the \emph{homogeneous} field on this tube for the difference inequality. Thus the comparison requires no upper bound on derivatives of the actual scaled coefficients. Until the arrest bracket, the reference has positive force and, away from arrest, \(U>0\). Up to arrest or a first exit from the comparison tube, the inverse-depth bound on the prefix and the difference inequality thereafter keep \((X,V_c,U)\) within \(O(E_\eps(\inlet))\) of the bounded reference in the corresponding coordinates. After the prefix this gives \(X\ge c_1/2\). Thus the state stays inside the chosen scaled box and cannot leave the positive-depth tube before the threshold bracket. At arrest the factor inside the positive part in \(\widehat\Lambda_\sigma\) has a positive lower bound and \(U'\) has a negative upper bound. The actual descending threshold \(U=\eps W_\eps/\inlet\) consequently exists, is the first one, and differs from reference arrest by \(O(E_\eps(\inlet))\) in \(s_c\), in \(X\) and in the inherited \(V=\sigma V_c\).
+
+\end{proof}
+\begin{lemma}[Two events on opening]\label{lem:twoevents}
+Start at the slip threshold supplied by Lemma~\ref{lem:compression}. The first zero of the signed force is a transverse event at positive depth and positive speed. The trajectory then reaches its first geometric exit with the data in \eqref{eq:outbound}. Each of the two elapsed intervals differs from its reference value by \(O(E_\eps(\inlet))\) in rebound units \(t_b\).
+\end{lemma}
+\begin{proof}
+In \(s_b\) set \(w_s=u/\eps,\ V_{\rm pr}=V-\vartheta u/\inlet^{3/2}\), and
+\(\widehat\Lambda_b=[{\xscale}^{1-2n}f({\xscale}X)-{\xscale}^{1-n}g({\xscale}X)V]_+\).
+The exact equations include
+\begin{align}
+ V_{\rm pr}'&=\sigmast(q)\widehat\Lambda_b+
+ \kappa_n(b-\vartheta a_T-\dot\vartheta u),\quad X'=-V,\nonumber\\
+ w_s'&=(t_b/\eps)a_T+e^{-1}(B-\mu A\Phi(w_s))\widehat\Lambda_b.\label{eq:rebound}
+\end{align}
+The dot denotes physical time. The mobility \(\sigmast(q)=C-B^2/A>0\) in the normal equation follows from \eqref{eq:proj} and differs from \(\sigma_{{\rm st},i}\) by \(O(t_c)=O(\inlet\kappa_n)\), which is absorbed into \(O(\kappa_n)\subset O(E_\eps(\inlet))\). At a small positive fixed \(w_s\) the free term is positive and the force term is nonnegative, since \(a_T,B>0\). Above a large fixed \(w_s\) the second term is nonpositive. As \(t_b/\eps=e^{1-1/n}\le1\), it follows that \(0<c_2\le w_s\le W_\eps+C\) on bounded intervals of rebound time. Thus \(|V_{\rm pr}-V|\le C e(1+W_\eps)\). The reference depth stays positive across first force release. On this tube the same pointwise comparison of forces and the homogeneous Lipschitz bound in \eqref{eq:rebound} give \(O(E_\eps(\inlet))\) errors in \(X,V\) throughout a fixed release bracket. Its physical impulse is \(O(\inlet^{3/2})\), preserving the mechanical bounds.
+
+\smallskip\noindent\emph{Locating the force zero.} The values of the actual and reference forces are already close. We locate release by following the factor inside the positive part of the load. Put \(J_{\xscale}(X)={\xscale}^{-n}J({\xscale}X)\), so that the true signed test is \(J_{\xscale}(X)-V\). On any compact interval of positive \(X\), \(J_{\xscale}(X)\) converges uniformly to \((A_e/B_e)X^n\). The identity
+\[
+ J_{\xscale}'(X)=\frac{J_{\xscale}(X)}{X}\,
+ \frac{\xscale X J'(\xscale X)}{J(\xscale X)}
+\]
+and \eqref{eq:reg-new} give a uniform positive lower bound for the derivative on that interval. Near the reference root \(V\) has a positive lower bound, and the exact signed derivative is
+\begin{equation}
+ (J_{\xscale}(X)-V)'=-J_{\xscale}'(X)V-(C-\mu B\Phi(w_s))\widehat\Lambda_b-\kappa_n b.\label{eq:signder}
+\end{equation}
+The first term has a strict negative upper bound. The other terms are small on a sufficiently short common bracket because the force vanishes at the reference root. Uniform convergence gives \(J_{\xscale}(X)-V>0\) at the left endpoint and \(J_{\xscale}(X)-V<0\) at the right, with positive load on the preceding rebound. The first root and its time are within \(O(E_\eps(\inlet))\) of the reference, with \(J_{\xscale}(X_L)=V_L>0\) exactly.
+
+\smallskip\noindent\emph{Reaching zero gap.} Continue the solution from that root with zero force. Now \(V'=\kappa_n b=O(\kappa_n\inlet)\), \(X'=-V\). Until \(X=X_L/2\) the derivative of \(J_{\xscale}(X)-V\) stays strictly negative by \eqref{eq:signder} on the force-free arc. Afterwards \(J_{\xscale}(X)\le J_{\xscale}(X_L/2)\) and \(J_{\xscale}(X_L/2)/J_{\xscale}(X_L)\to2^{-n}\le1/2\) uniformly, whereas \(V\ge3V_L/4\) for small \(\eps\). There is no reload. The first surface exit is transverse, its native time is within \(O(E_\eps(\inlet))\) of the reference and its speed changes by \(O(\kappa_n\inlet)\). This proves \eqref{eq:outbound} with the time estimates. At positive depth, continuous dependence holds on each stage. Near the surface the crossing speed is bounded away from zero, so we may use \(X\) as the independent variable. Together with transversality, these comparisons give continuous dependence of the events on the input and on positive compliance.
+
+\end{proof}

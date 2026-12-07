@@ -1,0 +1,119 @@
+\section{Identification at a known detector depth}\label{sec:cascade}
+Suppose the detector depth \(\delta\) is supplied with the record \(Y\) in \eqref{eq:record-new}. We bound the exponent difference between runs with the same four readings and depth. The two positions first determine a common damping fit. Fix a compact model family \(\HH\) with continuous elastic exponent \(P\), amplitude \(b_0\) and damping \(\eta\), taking values in \(I\times[b_-,b_+]\times\Theta\), where \(I=[p_-,p_+]\Subset(1,\infty)\), \(b_->0\) and \(\Theta\) is a compact positive damping set. The auxiliary parameter \(k\) lies in a compact positive interval \(\mathcal K\). Fix a sufficiently small section \(s\), then take \(0<\eps\le E\le E_0(s)<1\). We consider runs for which the last two completed contacts both cross the detector strictly.
+
+The reference return \(F_\eta(w)\) predicts the next touchdown from position \(w\). Under \textup{(A1)} of Appendix~\ref{sec:hypotheses} there are \(0<\rho<1\), \(\delta_{\rm b}>0\) and \(\nu>0\) such that every realized pair lies in a terminal band \([s_-(s),s]\Subset(0,s_0]\) and
+\begin{equation}
+ d/D\le C D^{\delta_{\rm b}},\qquad
+ |D-F_\eta(d)|/d^\rho\le C_s\eps^\nu .
+ \label{eq:observed-return}
+\end{equation}
+The separation constant \(C\) is independent of small \(s\). At each \(w\in(0,s_0]\), every damping secant of \(F_\theta(w)/w^\rho\) has slope at most \(-c_\Theta<0\). Write \(g_d(\theta)=F_\theta(d)/d^\rho\) and take the point \(\bar y\) nearest \(D/d^\rho\) in \(\overline{g_d(\Theta)}\), choosing the smaller point in a tie. The secant bound extends \(g_d^{-1}\) uniquely to this closure with Lipschitz constant \(1/c_\Theta\) and values in \(\Theta\). Its value \(\widehat\eta\) at \(\bar y\) satisfies
+\[
+ c_\Theta|\widehat\eta-\eta|\le|\bar y-g_d(\eta)|
+ \le 2|D/d^\rho-g_d(\eta)|\le 2C_s\eps^\nu ,
+\]
+since \(g_d(\eta)\) is an admissible point in the projection.
+
+Two structural exponents \(\kappae>0\) and \(\kappav\in\R\), common to the candidate models, describe the contact times. To see the scale in the mechanical example, consider the reference elastic load \(A_e x^P\) at scaled indentation \(x=-y/\eps^2\). Its stored energy \(U(z)\) at physical penetration \(z>0\) is
+\[
+ U(z)=\int_0^z A_e(z'/\eps^2)^P\,\dd z'
+   =\frac{A_e}{P+1}\eps^{-2P}z^{P+1}.
+\]
+Twice its square root is \(b_0\eps^{-P}z^{1/t(P)}\), where \(b_0=\sqrt{4A_e/(P+1)}\) and \(t(P)=2/(P+1)\). Energy of order \(w^{\kappae}\) thus corresponds to penetration of order \(\eps^{2P/(P+1)}w^{\kappae/(P+1)}\). Dividing by the approach speed of order \(w^{\kappav}\) gives the time scale. In the abstract family we assume the resulting level and clock relations below. For a trial exponent \(p\) put
+\[
+ t(p)=\frac{2}{p+1},\qquad \texp(p)=\frac{2p}{p+1},\qquad
+ \wexp(p)=-\kappav+\frac{\kappae}{p+1}.
+\]
+In coordinates proportional to the square root of stored energy, the inner and outer levels of the same detector are, respectively,
+\begin{equation}
+ i_{\rm act}= b_0\delta^{1/t(P)}\eps^{-P}d^{-\kappae/2},
+ \qquad \alpha i_{\rm act},\qquad \alpha=(d/D)^{\kappae/2}.
+ \label{eq:cascade-transfer}
+\end{equation}
+Only \(\alpha\) is needed to transfer a trial level between the contacts. Write \(M_w(p,\theta;i)\) for the dimensionless time above level \(i\) in the reference contact with damping \(\theta\). It includes the outward travel after force release. The reference ratio of the two durations is
+\begin{equation}
+ R(p,\theta;i)=
+ (d/D)^{\wexp(p)}\frac{M_d(p,\theta;i)}{M_D(p,\theta;\alpha i)} .
+ \label{eq:ratio-G}
+\end{equation}
+In \(R\) we suppress the observed bases \(d,D\). Under \textup{(A2)} the inner reference peak \(\Pi=W_{\rm pk}(d,\theta)\in[c_{\rm pk},C_{\rm pk}]\Subset(0,\infty)\) is independent of \(p,b_0\) and is Lipschitz in damping on the band. As the inner visit shrinks to zero, \(R(p,\theta;\Pi)=0\). The level secant in \textup{(A2)(i)} satisfies, for \(0\le i_1<i_2\le\Pi\),
+\[
+ R(p,\theta;i_1)-R(p,\theta;i_2)\ge c_s\big(i_2^{t(p)}-i_1^{t(p)}\big).
+\]
+Throughout \(0\le i\le C_{\rm pk}\) the outer factor \(M_D(p,\theta;\alpha i)\) decreases strictly and has a positive lower bound independent of small \(s\). Its logarithm is Lipschitz in \(i^{t(p)}\) on each terminal band.
+
+At zero depth the bounds \(c_0\le M_w(p,\theta;0)\le C_0\), \(c_0>0\), and \(|\partial_p\log M_w(p,\theta;0)|\le C_1\) hold uniformly on \((0,s_0]\). For each fixed \(0\le i\le C_{\rm pk}\), the parameter bounds in \textup{(A2)(ii)} give uniform Lipschitz continuity in \(p\) and H\"older continuity of exponent \(0<\mathfrak h\le1\) in \(\theta\) on the band, for both \(R(p,\theta;i)\) (extended by zero above the peak) and \(\log M_D(p,\theta;\alpha i)\). The bound \(|\partial_p\log M_d(p,\theta;i)|\le C_2\) holds at \(0<i<\Pi\), and \(|\partial_p\log M_D(p,\theta;\alpha i)|\le C_2\) throughout \(0\le i\le C_{\rm pk}\), independently of small \(s\).
+
+Write \(\mathcal L=\log(1/\eps)\). The physical clock estimates in \textup{(A2)(iii)} apply to every detected record. They bound the physical level by \(i_{\rm act}\le W_{\rm pk}(d,\eta)+C_s\eps^{\rate}\) for some \(\rate>0\). At the clipped level \(i=\min(i_{\rm act},W_{\rm pk}(d,\eta))\) they give
+\begin{align}
+ T_d/T_D &= R(P,\eta;i)+O_s(\eps^{\rate}),\nonumber\\
+ \log T_D &=-\texp(P)\mathcal L-t(P)\log b_0
+       +\wexp(P)\log D+\log M_D(P,\eta;\alpha i)+O_s(\eps^{\rate}).
+ \label{eq:cascade-clocks}
+\end{align}
+The first estimate controls the absolute error even when the reference inner duration vanishes. The positive lower bound for \(M_D\) permits a logarithmic error estimate for the outer clock throughout this range.
+
+Fix an upper endpoint \(\bar\delta>0\) for the allowed physical detector settings. For any recorded quantities \(O\), let \(\mathcal P(o)\) be the set of exponents of runs giving \(O=o\) on the strictly detected domain at ceiling \(E\) and section \(s\). The deterministic minimax absolute error is
+\begin{equation}
+ \risk^O(E;s)=\inf_{\widehat p}\sup_{\rm runs}|\widehat p(O)-P|
+       =\tfrac12\sup_{o\ {\rm realized}}\big(\sup\mathcal P(o)-\inf\mathcal P(o)\big).
+ \label{eq:risk-cascade}
+\end{equation}
+The midpoint on each nonempty compatible set attains the infimum, whether or not its endpoints are realized.
+
+\begin{theorem}[Two completed impacts at a known depth]\label{thm:cascade}
+Fix the compact families \(\HH,\mathcal K\) in \textup{(A1)--(A2)}, then a sufficiently small section \(s>0\). There are \(a_0>0\), \(C_s>0\) and \(E_0(s)\in(0,1)\) such that, for \(0<E\le E_0(s)\), on the nonempty detected domain,
+\[
+                   \risk^{Y,\delta}(E;s)\le C_s E^{a_0}.
+\]
+The estimate is uniform over realized physical depths \(0\le\delta\le\bar\delta\). The compliance, amplitude, auxiliary parameter and number of preceding returns may all be unknown.
+\end{theorem}
+
+At fixed \(s\), detection and \eqref{eq:cascade-transfer} give \(\delta\le C_s\eps^{\texp(P)}\) by the peak bound in \textup{(A2)}. Thus a detector kept at a single positive physical depth eventually supplies no pair. The positive-depth assertion includes settings that shrink with \(E\), with no minimum clearance below the inner peak.
+
+\begin{proof}
+Write \(H_b=\log(D/d)\). By \eqref{eq:observed-return}, \(H_b\ge\delta_{\rm b}\log(1/s)-\log C\). At zero depth put \(G(p,\theta)=-\log R(p,\theta;0)\). Then
+\[
+ \partial_p G=-\frac{\kappae H_b}{(p+1)^2}+O(1)\le -c_I H_b .
+\]
+Indeed the two log derivatives contribute at most \(2C_1\) in magnitude. We choose \(s\) small enough that this is at most half of \(\kappae H_b/(p_++1)^2\). At the fitted damping, \(G(\cdot,\widehat\eta)\) is strictly decreasing on \(I\). For the measured \(g=\log(T_D(0)/T_d(0))\), the estimate is the unique \(\widehat p\in I\) satisfying \(G(\widehat p,\widehat\eta)=\operatorname{proj}_{G(I,\widehat\eta)}g\). By \eqref{eq:cascade-clocks} the absolute ratio error is \(O_s(\eps^{\rate})\), and the log ratio has the same error bound since \(R\) is bounded away from zero on the fixed band. At \(i=0\), H\"older continuity in damping, the positive ratio bound and the damping fit give \(G(p,\widehat\eta)-G(p,\eta)=O_s(\eps^{\nu\mathfrak h})\). The slope bound for \(G\) therefore gives an algebraic error in \(p\).
+
+At \(\delta>0\), solving \eqref{eq:cascade-transfer} for \(\delta\) gives
+\(\delta=b_0^{-t(P)}\eps^{\texp(P)} d^{\kappae/(P+1)} i_{\rm act}^{t(P)}\).
+The same amplitude and compliance factors multiply the outer time. Dividing yields the second observable
+\begin{equation}
+ \begin{aligned}
+ \log(T_D(\delta)/\delta)+\kappav\log D
+    &=\Psi(P,\eta;i)+O_s(\eps^{\rate}),\\
+ \Psi(p,\theta;i)
+    &=\frac{\kappae H_b}{p+1}-t(p)\log i+\log M_D(p,\theta;\alpha i).
+ \end{aligned}\label{eq:known-depth-clock}
+\end{equation}
+Clipping affects the logarithm of the level only within \(O_s(\eps^{\rate})\) of a peak bounded away from zero.
+
+Consider two runs with the same \((Y,\delta)\). Their inner levels in \eqref{eq:cascade-transfer} may differ through \(P,b_0,\eps\). Order the exponents as \(p_1\le p_2\). For run \(m=1,2\) first clip its actual level to its own peak as in \eqref{eq:cascade-clocks}, then to \(\Pi=W_{\rm pk}(d,\theta)\) at the common fitted damping \(\theta=\widehat\eta\). Write \(i_m\) for the resulting level, so \(0<i_m\le\Pi\). Let \(e_{12}=\eps_1^{\bar a}+\eps_2^{\bar a}\), with \(0<\bar a\le\rate\) chosen to absorb the H\"older and peak errors. For each prediction \(Z=R,\Psi\), we have \(\lvert Z(p_2,\widehat\eta;i_2)-Z(p_1,\widehat\eta;i_1)\rvert=O_s(e_{12})\). Indeed \(R\) extends by zero above its peak, and any further clipping in \(\Psi\) occurs near a positive level where the outer log clock is Lipschitz in \(i^{t(p)}\).
+
+At fixed level the exponent derivative bounds in \textup{(A2)(ii)} give
+\begin{align}
+ \partial_p\log R&=\frac{\kappae H_b}{(p+1)^2}+O(1)\ \ge c_I H_b,\nonumber\\
+ \partial_p\Psi&=\frac{-\kappae H_b+2\log i}{(p+1)^2}+O(1)\ \le -c_I H_b .
+ \label{eq:two-slopes}
+\end{align}
+Here \(2\log i\le2\log C_{\rm pk}\). By reducing \(s\) we can ensure
+\[
+ \frac{\kappae H_b}{(p_++1)^2}
+ \ge 2\left(2C_2+\frac{2(\log C_{\rm pk})_+}{(p_-+1)^2}\right)
+\]
+for every realized pair. The slope bounds therefore hold even as \(i\downarrow0\). Both \(R\) and \(\Psi\) decrease with \(i\). For \(p_1\le p_2\), the fixed-level order \(R(p_2,\theta;i)\ge R(p_1,\theta;i)\) extends to the peak, where both ratios are zero. By continuity the bound \(\Psi(p_1,\theta;i)-\Psi(p_2,\theta;i)\ge c_I H_b(p_2-p_1)\) also holds there.
+
+If \(i_2\ge i_1\), then \(\Psi(p_2,\theta;i_2)\le\Psi(p_2,\theta;i_1)\), so the bound on the difference between the fitted values gives \(c_IH_b(p_2-p_1)\le C_s e_{12}\). If \(i_2<i_1\), we split \(R(p_2,\theta;i_2)-R(p_1,\theta;i_1)\) at \(R(p_2,\theta;i_1)\). Since both resulting terms are nonnegative by the level and exponent comparisons above,
+\[
+ \big[R(p_2,\theta;i_2)-R(p_2,\theta;i_1)\big]+
+ \big[R(p_2,\theta;i_1)-R(p_1,\theta;i_1)\big]\le C_s e_{12} .
+\]
+If \(i_1\le\Pi/2\), the secant to \(\Pi\) gives \(R(p,\theta;i_1)\ge c_s'>0\) uniformly in \(p\). By \eqref{eq:two-slopes} the second term is at least \(c_s'c_I H_b(p_2-p_1)\). If \(i_1>\Pi/2\), applying \textup{(A2)(i)} to the first term instead gives
+\[
+ 0\le i_1^{t(p_2)}-i_2^{t(p_2)}\le C_s e_{12}.
+\]
+Both powers are now bounded away from zero for small \(E\). On this interval the level change in \(\Psi(p_2,\theta;\cdot)\) costs \(O_s(e_{12})\), by the outer log-clock bound and the Lipschitz continuity of the logarithm there. Its fixed-level exponent slope again gives \(p_2-p_1\le C_s e_{12}\). Taking half the supremum of the compatible differences proves the assertion.
+\end{proof}

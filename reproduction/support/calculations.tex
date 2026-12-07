@@ -1,0 +1,41 @@
+\section{A finite-compliance calculation}\label{sec:numbers}
+We use the same vertical-guideway oscillator for the known-depth exponent fit and for two launches with hidden detector depths. In this mechanism the upper mass is at height \(1+\psi\) above the substrate, with \(\psi\) increasing upwards. Measure the rod angle \(\phi\) from the downward vertical towards the positive tangential direction. The lower tip then has signed gap \(y=1+\psi-\cos\phi\) and tangential position \(x_t=\sin\phi\). Write \(q=(\phi,\psi)\), \(\omega=\dot\phi\). In the units where both masses and the rod length are one, take
+\[
+ \mathsf M_{\rm m}=\begin{pmatrix}1&\sin\phi\\\sin\phi&2\end{pmatrix},
+ \qquad f_{\rm ext}=\binom{-(\phi-\phi_0)-\sin\phi}
+                         {-c_\psi\dot\psi-2-\cos\phi\,\omega^2}.
+\]
+Set \(\cos\phi^*=3/5,\ \sin\phi^*=4/5,\ \omega^*=-1,\ U_*=3/5,\ \mu=25/12,\ c_\psi=125/324,\ \phi_0-\phi^*=49/45\). Direct substitution in \eqref{eq:jet} gives
+\[
+ \begin{aligned}
+ (a,h_G,\sigmaG,\beta)&=(175/408,3/4,1/2,7/3),\\
+ (\cjet,d_T,\ell,\gamma_*)&=(186037/99144,13/27,186037/56700,49879/25200).
+ \end{aligned}
+\]
+Use the homogeneous law at \(b_0=1\), \(\Phi=\tanh\), \(s=0.05\), and the incoming rigid data satisfying \(\mob_0=0.012,\ b=-\ell\mob_0\) on the near-jam branch. With \(Y_0=V_0=0\) this gives \(\phi_\nu=0.952593599983,\ \omega_\nu=-0.943775898274\). Two implementations follow closing, release through penetration, and geometric opening to the first section crossing. Radau uses projected accelerations at relative tolerance \(2\times10^{-9}\). BDF solves the original mass matrix at \(3\times10^{-10}\). Both locate the directed surface and detector crossings during integration.
+
+\paragraph{Calibrated depth.}
+At \(k=1,\ \eps=10^{-7},\ P=3,\ \eta=0.55\), the last two completed touchdowns are numbers 3 and 4 at \(d=0.01311818,\ D=0.03722683\), so the outer index is \(j=1\). The Radau durations in model time units and the fitted exponents are
+\begin{center}
+\begin{tabular}{@{}rccc@{}}
+\hline
+\(\delta\)&\(T_d(\delta)\)&\(T_D(\delta)\)&\(\widehat p\)\\
+\hline
+\(0\)&\(1.464294\times10^{-8}\)&\(4.049215\times10^{-9}\)&2.924301\\
+\(3\times10^{-13}\)&\(1.126981\times10^{-8}\)&\(3.653247\times10^{-9}\)&2.955102\\
+\hline
+\end{tabular}
+\end{center}
+At this compliance the two estimates fall below the generating exponent \(3\) by about \(0.076\) and \(0.045\), respectively.
+
+At trial damping \(\theta\) and measured target \(w=d\) or \(D\), start a chain of \(N\) iterates of the reference map \(T_\theta\) at a smaller base with \(S=d_T,\ Q=\cjet/3\). Vary the starting base until the endpoint \(w_N\) satisfies \(\log(w_N/w)=0\). Its two velocity coordinates supply the reference inlet at \(w\). From the inlet at \(d\), one more return gives the predicted \(F_\theta(d)\). Solving \(F_\theta(d)=D\) on \([0.1,1.5]\) gives \(\widehat\eta=0.536736\). With \(I=[1.25,4]\), fit \(T_d(0)/T_D(0)=R(p,\widehat\eta;0)\) using \eqref{eq:ratio-G}. At positive depth solve \eqref{eq:ratio-G} and \eqref{eq:known-depth-clock} for exponent and inner level. The fitted level is \(5.268\%\) of the inner graph peak.
+
+Increasing the chain from six to eight predecessor returns preserves all six displayed decimal places of both exponent estimates. To check the evaluation of the two fitted clock equations at 45-digit precision, we keep the measured \(d,D\), the positive depth \(\delta\), and the damping, exponent and inner peak fraction from the eight-return fit. At the two eight-return inlets we independently evaluate the scalar profiles and their time integrals, using that fraction of the scalar inner peak for \(i\) and \((d/D)^{3/2}i\) at the outer contact. The absolute difference between the resulting \(R\) and the Radau ratio \(T_d/T_D\) is about \(5.0\times10^{-13}\). The absolute difference between \(\Psi\) and the Radau observable \(\log(T_D/\delta)+2\log D\) is about \(4.1\times10^{-14}\). These residuals measure agreement with the clock equations at the fitted graph inlets. The physical inner inlet can still differ from its graph value.
+
+\paragraph{Hidden depth.}
+Keeping that first launch, set \(\delta_1=1.15\times10^{-12}\) and take \(k_2=1.02\) in the second. Vary \((\log(\eps_2/\eps_1),\eta_2-\eta_1,p_2-p_1,\log(\delta_2/\delta_1))\). A four-equation fit gives shifts approximately \((0.0267453,0.00040452,0.0251014,0.0115690)\). Using the full-precision shifts, we compute \(\max_{1\le m\le4}|Y_{2,m}/Y_{1,m}-1|\) for the positions and durations in \eqref{eq:record-new}. It is below \(2\times10^{-6}\) separately for Radau and BDF. The two durations are approximately \(2.23038\times10^{-9}\) and \(2.53729\times10^{-9}\). In chronological order the peak-to-depth ratios, starting with the incoming excursion, are
+\[
+ (0.01989,0.07535,0.36851,1.18154,2.70870),\qquad
+ (0.02060,0.07670,0.37077,1.17954,2.68941).
+\]
+Only the last two excursions in each run exceed the detector depth. Figure~\ref{fig:record-selection} shows the five ratios and the stop order. The integrated crossings give two complete visits, and the section event occurs at positive gap in the following flight. For these two numerical launches, the reported residual is the largest relative difference between corresponding readings. For the lower bound in Proposition~\ref{thm:counter}, the fixed-point argument in Section~\ref{sec:box} proves the existence of trajectory pairs with identical complete detector lists and the same outer index.

@@ -1,0 +1,131 @@
+\section{From the first flights to the terminal return}\label{sec:return}
+The first geometric outlet~\eqref{eq:firstout} initiates a flight lasting time of order \(\sqrt\eps\). The next contact launches the second flight at speed of order \(\eps^{3/4}\) by Appendix~\ref{sec:contact}. Its duration is of order \(\eps^{3/8}\). In each flight the strict concavity of the divided gap in \eqref{eq:concave} identifies the bracketed positive root as the first closing.
+
+\subsection{Signed recollision and entrance to the recurrent sector}\label{sec:firstflight}
+For the prescribed launch, \eqref{eq:firstout} gives the velocity and mobility at the first exit. We propagate those data through two flights to obtain the position and both inlet velocities at \(d_2\). Set \(\inlet=\sqrt\eps\). From the first geometric outlet, in time \(\inlet  t\), the gap divided by \(\inlet^3\) converges to \(q_{\rm in}t-\ell \mob_k t^2/2-{\cjet}t^3/6\). Integration of the smooth free equations gives this convergence in \(C^1\) on bounded time intervals. Let \(T_f\) be its nonzero positive root. By \eqref{eq:concave} this is a first closing event at the indicated scale. Its data \eqref{eq:signed} have limiting values
+\[
+ {\cjet}T_f^2+3\ell \mob_kT_f=6q_{\rm in},\quad
+ \minlet=\mob_k-aT_f,\quad S=d_TT_f,\quad Q=T_f(\ell \mob_k/2+{\cjet}T_f/3).
+\]
+Indeed \(2h_GQ-\minlet S=T_f\{\gamma_*\mob_k+(2h_G{\cjet}/3+ad_T)T_f\}>0\). Thus the actual signed incidence lies in a compact admissible set, even if \(\minlet\) changes sign. Here \(e=\eps^{1/4}\), so the error in \eqref{eq:outbound} tends to zero. Its outlet has \(v_x=\eps^{3/4}(R+o(1))\) with \(R=q_0(\minlet,h_G,\sigmaG,Q,S;\eta)>0\), \(b_x=O(\inlet)\), and \(d_x=O(\inlet)\).
+
+With time unit \(L_2=\eps^{3/8}\), the next gap divided by \(L_2^3\) tends to \(Rt-{\cjet}t^3/6\). The nonzero root again gives the true first touchdown after this flight. Its elapsed time is \(T\sim C_2 L_2\), where \(C_2=\sqrt{6R/{\cjet}}\). Integrating \(\dot d=1+O(\inlet+t)\) from \(d_x=O(\inlet)\) gives \(d_2-T=O(\inlet+L_2^2)=O(\inlet)\). Since \(\inlet=o(L_2)\), the second touchdown position \(d_2\) has the same leading coefficient. Its position and velocity estimates are
+\begin{equation}
+ d_2\sim C_2\eps^{3/8},\quad
+ u_2=d_Td_2+O(d_2^{4/3}),\qquad
+ -v_2=({\cjet}/3)d_2^2+O(d_2^{7/3}). \label{eq:d2}
+\end{equation}
+
+For the slip estimate we start with \(u_x-d_Td_x=O(\inlet)\) by \eqref{eq:outbound} and the outlet position bound. Integrating \(\dot u-d_T\dot d=O(\inlet+t)\) along the flight gives \(u_2-d_Td_2=O(\inlet+L_2^2)=O(d_2^{4/3})\). To estimate the normal velocity, we integrate \(\dot b=-{\cjet}+(\dot b+{\cjet})\) twice from \(0\) to \(T\). The touchdown condition \(y(T)/T=0\) then lets us eliminate \(v_x\) from the expression for \(v(T)\). Writing \(D=d(T)\) locally for the endpoint of this flight, we obtain the identity
+\begin{equation}
+ -v(T)-({\cjet}/3)D^2=({\cjet}/3)(T^2-D^2)-b_xT/2
+ -\frac1{2T}\int_0^T(T^2-t^2)(\dot b+{\cjet})\,\dd t.\label{eq:cancel}
+\end{equation}
+At \(D=d_2\) the terms are \(O(\inlet  L_2),O(\inlet  L_2),O(L_2^3)\). Since \(\inlet\asymp d_2^{4/3}\), the two velocity bounds in \eqref{eq:d2} require only convergence of the scaled launch speed to \(R\). All events used to reach \(d_2\) are continuous in positive \(\eps\).
+
+The scaled first-release limits in \eqref{eq:firstout} have algebraic errors, uniformly on the regular family. In the first flight the Taylor remainder in the scaled cubic and its first derivative is bounded by these errors plus \(O(\sqrt\eps)\). The positive root stays in a compact transverse bracket. Thus the signed inlet has algebraic errors. There \(e=\sigma=\eps^{1/4}\), and the relative speed error is bounded by the inlet error plus \(C(\sigma+E_\eps(\sqrt\eps))\) by Lemma~\ref{lem:can} and \eqref{eq:outbound}. This is algebraic by \eqref{eq:reg-new}. The second cubic at scale \(L_2=\eps^{3/8}\) adds \(O(\sqrt\eps/L_2+L_2)\) and again has a transverse root. Consequently
+\begin{equation}
+ d_2/\eps^{3/8}=C_2+O(\eps^{a_2}),\qquad a_2>0,
+ \label{eq:d2-rate}
+\end{equation}
+with the bounded inlet velocity coordinates of \eqref{eq:d2}.
+
+\subsection{Free flight with an independent launch speed}
+The outgoing speed inherits the error of the contact law. To pass that error to the next inlet, we first differentiate the smooth flight with respect to an independent speed. Only afterwards do we substitute the speed calculated from the contact. This order avoids differentiating the actual force law at large depth.
+
+For a reference inlet with velocity coordinates \eqref{eq:fibres}, the contact uses \(\minlet=-a\), \(h_i=h(\phi(d),0)\), \(\sigma_{{\rm st},i}=\sigmast(\phi(d),0)\) and the exit speed of Lemma~\ref{lem:can}.
+
+From the reference outlet \((d,0,0,d^{3/2}q)\) use \(q\) as an independent variable in a compact positive interval. To express the fractional powers of the inlet and flight scales as integer powers, put \(l=d^{1/12}\), so \(d^{1/3}=l^4\) and \(d^\rho=l^9\) for \(\rho=3/4\). Denote by \(T,D\) the first flight time and next base, and put \(J_U=u_0(T)-d_TD,\ J_W=-v(T)-({\cjet}/3)D^2\). Let \(b_d^*\) be the partial derivative of \(b\) at \(G\) in \(d\) at fixed \(u_0,y,v\). Taylor expansion at jam and integration from the reference outlet give
+\begin{align}
+ T&=d^\rho\mathfrak t(l,q),\qquad D=d^\rho\widehat D(l,q),\qquad
+ \mathfrak t(0,q)=\widehat D(0,q)=\sqrt{6q/{\cjet}},\nonumber\\
+ D-T&=d+d^{2\rho}R_d,\qquad b_x=b_d^*d+d^{3/2}R_b,\nonumber\\
+ J_U&=-d_Td+d^{2\rho}R_U,\qquad
+ J_W=-(2{\cjet}/3+b_d^*/2)dD+d^2R_0+d^{3\rho}R_1. \label{eq:freejets}
+\end{align}
+All remainders here are \(C^1\) with bounded derivatives in \(l,q\). Write \(X=(d,u_0,y,v)\) in the flight chart and let \(t\) denote scaled time. The substitution \(X(l^9t)=G+l^9\widehat X(t)\) gives
+\[
+ \widehat X(0)=(l^3,0,0,l^9q),\qquad \frac{\dd\widehat X}{\dd t}=F_0(G+l^9\widehat X).
+\]
+For a smooth state function \(r_f\) with \(r_f(G)=0\), the integral Taylor formula gives
+\[
+ r_f(G+l^9\widehat X)=l^9\int_0^1
+ Dr_f(G+\sigma_f l^9\widehat X)\widehat X\,\dd\sigma_f .
+\]
+In particular this applies to \(r_f=F_0b+\cjet\). Twice integrating \(\dot v=b\) yields
+\[
+ l^{-27}y(l^9t)=qt-{\cjet}t^3/6+(b_d^*/2)l^3t^2+l^9R_y(l,t,q)
+\]
+with bounded first derivatives on the positive root bracket. The implicit function theorem and \eqref{eq:concave} give the flight-time formula and \(\mathfrak t=\sqrt{6q/{\cjet}}+O(l^3)\) with the same order under \(l\partial_l,\partial_q\) for the remainder. The residuals \(\dot d-1,\dot u_0-d_T\dot d\) vanish at \(G\), giving the expansions for \(D-T,J_U\). Substituting \(T=D-d-d^{2\rho}R_d\) and the outlet Taylor expansion in \eqref{eq:cancel} gives the expansion for \(J_W\). Its integral is \(d^{3\rho}\) times a bounded \(C^1\) function, by \(t=T\sigma_f\).
+
+The significance of the cancellation in \eqref{eq:cancel} is clearest after division. The slip denominator is \(D^{4/3}\asymp d\), while the normal-velocity denominator is \(D^{7/3}\asymp d^{7/4}\). The leading term \(dD\) in \(J_W\) has exactly this second order. Consequently the map
+\begin{equation}
+ q\longmapsto \left(\log(D/d^{3/4}),\
+ J_U/(d_TD^{4/3}),\ J_W/(({\cjet}/3)D^{7/3})\right)\label{eq:qlip}
+\end{equation}
+is uniformly Lipschitz as \(d\downarrow0\). After division, each coefficient in \eqref{eq:freejets} and its \(q\)-derivative is bounded.
+
+By Lemma~\ref{lem:can} and \eqref{eq:fibres}, \(q=q_*+O(d^{1/3})\), also for the remainder under \(d\partial_d,D_\xi\). In \eqref{eq:freejets}, \(d^{2\rho}/d=d^{1/2}\), \(d^2/d^{1+\rho}=d^{1/4}\), \(d^{3\rho}/d^{1+\rho}=d^{1/2}\). At the next base \(D\), applying \eqref{eq:fibres} to the two velocities gives the updated velocity pair \(\xi^+=(J_U/(d_TD^{4/3}),J_W/((\cjet/3)D^{7/3}))\), the last two outputs of \eqref{eq:qlip}. Substitution of the leading terms of \eqref{eq:freejets} gives \eqref{eq:refjet} for bounded independent inlet coordinates.
+The estimates on the remainders hold under \(d\partial_d,D_\xi\), with velocity derivatives \(O(d^{1/3})\) because all dependence on \(\xi\) enters through \(q\).
+
+\subsection{Uniform comparison on the expanding sequence}
+The actual map \(T_\eps\) follows a closing touchdown through contact and free flight to the next closing touchdown. Compare it with the reference map \(T_\eta\) at the same numerical input \((d,\xi_U,\xi_W)\) in \eqref{eq:fibres}. Thus the scaled slip \(S\) specifies \(u/d\) at the actual inlet and \(u_0/d\) at the reference inlet, while \(Q=-v/d^2\) in both. The distinction costs \(|r|/D^{4/3}\) at a common outlet of the flight. Use log base and the two velocity coordinates as outputs. For bounded \(\xi\) and \(c_2\eps^{3/8}\le d\le d_0\) with \(c_2>0\) fixed, the contact-speed error \eqref{eq:outbound} and the flight estimate \eqref{eq:qlip} together give
+\begin{equation}
+ \|T_\eps-T_\eta\|\le C\left(E_\eps(d)
+             +\frac{|r|+t_c+\eps(1+W_\eps)}{d}\right).\label{eq:actual-return}
+\end{equation}
+\smallskip\noindent\emph{First vary the outlet state at equal speed.} Retain the actual outgoing speed \(q_{\rm act}=v_x/d^{3/2}\), in a fixed positive interval by \eqref{eq:outbound}. Compare the free flight from the actual geometric outlet to the reference outlet \((d,0,0,d^{3/2}q_{\rm act})\). Both start at zero gap with exactly the same normal speed. Their base and slip differences sum to at most \(\Delta=C(|r|+t_c+\eps(1+W_\eps))\). Here \(\Delta/d=o(1)\) uniformly on the strip. Lipschitz continuity of the free field gives \(O(\Delta)\) state and acceleration differences on the \(O(d^\rho)\) flight horizon. Write \(b_1(t),b_2(t)\) for the two free normal accelerations. Since the initial normal speeds agree, \(v_1(t)-v_2(t)=\int_0^t(b_1(\tau)-b_2(\tau))\,\dd\tau=O(\Delta t)\). The initial gaps also agree, so \((y_1(t)-y_2(t))/t=O(\Delta t)\). Both differences are \(O(\Delta d^\rho)\) throughout the root bracket. At the reference root the slope of the divided gap has size \(\asymp d^\rho\), retaining this bound on a fixed relative bracket. Thus the flight times and bases differ by \(O(\Delta)\). At the root the normal acceleration is \(O(d^\rho)\). Including this root shift, the residuals for the two flights satisfy
+\[
+ J_{U,1}-J_{U,2}=O(\Delta),\qquad J_{W,1}-J_{W,2}=O(\Delta d^\rho).
+\]
+Division in \eqref{eq:qlip}, the \(O(\Delta/d^\rho)\) relative change of denominators, and conversion to physical slip cost \(O(\Delta/d)\).
+
+\smallskip\noindent\emph{Then vary the speed at a fixed outlet.} Change \(q_{\rm act}\) to \(q_{\sqrt d}\) at the reference outlet. By \eqref{eq:qlip} this costs \(O(E_\eps(d))\). In particular the constitutive tail error is never multiplied by a negative power of \(d\).
+
+Throughout this strip \(e\le C\eps^{7/16}\), \(\xscale\ge c_3\eps^{-7/(16n)}\), \(t_c/d=\kappa_n\le e\), \(|r|/d\le C\eps^{1/8}\) and \(\eps(1+W_\eps)/d\to0\). By \eqref{eq:reg-new} the right side of \eqref{eq:actual-return} is uniformly \(O(\eps^\nu)\) for some \(\nu>0\), after absorbing the logarithm. At \(d_2\) the velocity coordinates in \eqref{eq:d2} are bounded, so the next true inlet satisfies
+\begin{equation}
+ d_3\sim K C_2^{3/4}\eps^{9/32},\qquad \xi_3-\xi_*=o(1).\label{eq:d3}
+\end{equation}
+For the return from \(d_2\), take the ball of reference inlet velocities large enough to contain the inlet data in \eqref{eq:d2}. Thereafter a fixed ball about \(\xi_*\) suffices. All these returns are to a closing geometric crossing, and the impulses, \(O(d)\) during contact, and the \(O(d^{3/4})\) flight horizon keep each cycle within \(Cd^{3/4}\) of \(G\). Reducing \(d_0\) ensures \(\dot d=-\mob_\phi(\phi,0)\omega/a>1/2\) throughout.
+
+\subsection{Damping dependence and accuracy of the entrance data}\label{sec:selection}
+The graph constructed in Section~\ref{sec:model} is parametrized by phase. The position fit requires regularity in damping at a fixed physical base. We first estimate the change at fixed phase, then invert the parametrization.
+\begin{lemma}[Damping dependence of the graph]\label{lem:graph-fit}
+On sufficiently small recurrent bases the secant slopes of \(\theta\mapsto F_\theta(d)/d^\rho\) are negative and bounded away from zero on \(\Theta\). The graph fibres and \(\ph_\theta(d)\) are Lipschitz in \(\theta\) on each fixed positive band.
+\end{lemma}
+\begin{proof}
+By \(\eRG(\theta)=\sqrt{2\sigmaG}\,e_R(\theta\sqrt{2\sigmaG})\) and the derivative in \eqref{eq:eR-def}, \(K_\theta=\sqrt{6q_*(\theta)/\cjet}\) has strictly negative derivative bounded away from zero on \(\Theta\).
+
+For bounded independent \(\xi\) the normalized base return is \(\widehat D(d^{1/12},q_{\sqrt d})\) from \eqref{eq:freejets}, whose difference from \(\sqrt{6q_{\sqrt d}/{\cjet}}\) is \(O(d^{1/4})\) also after differentiation in the independent speed. At fixed \(\xi\) the six inputs to the recurrent contact have the following deviations from their limits:
+\[
+\begin{aligned}
+ \sigma-0 &=\sqrt d, & \minlet-(-a)&=0,\\
+ h_i-h_G &=O(d), & \sigma_{{\rm st},i}-\sigmaG&=O(d),\\
+ Q-\cjet/3 &=O(d^{1/3}), & S-d_T&=O(d^{1/3}).
+\end{aligned}
+\]
+Here \(h_i=h(\phi(d),0)\) and \(\sigma_{{\rm st},i}=\sigmast(\phi(d),0)\). All six differences are independent of \(\theta\). Lemma~\ref{lem:can} bounds the input derivatives of both \(q\) and \(\partial_\theta q\) along the segment between these inlets in \eqref{eq:signed}. Hence \(q_{\sqrt d}-q_*(\theta)\) and its damping derivative at fixed \(\xi\) are \(O(d^{1/3})\). Substitution in \eqref{eq:freejets} bounds the damping derivatives of the two centred velocity remainders in \eqref{eq:refjet} by \(O(d^{1/4})\).
+
+In the coordinates \(x=\log(K_\theta^4/d)\), \(z_f=\xi-\xi_*(\theta)\), the substitution \(\mathcal G_\theta\) on graph corrections defined by the invariance equation in Section~\ref{sec:realized} evaluates these remainders at \(x=\upsilon/\rho+\alpha(\upsilon/\rho)\). Write \(v_\theta=(\alpha_\theta,\zeta_\theta)\) for the fixed correction. We first compare these functions at the same phase \(\upsilon\). For a fixed trial profile, changing \(\theta\) to \(\theta'\) changes the physical log position \(\log d=4\log K_\theta-x\) by \(4\log(K_{\theta'}/K_\theta)=O(|\theta'-\theta|)\) and \(\xi_*\) by \(O(|\theta'-\theta|)\), giving \(\|\mathcal G_{\theta'}v_\theta-\mathcal G_\theta v_\theta\|\le C|\theta'-\theta|\) in the exponentially weighted norm. The uniform contraction \(r_g<1\) gives \(\|v_{\theta'}-v_\theta\|\le C|\theta'-\theta|\). Now fix the physical position \(d\). For each damping recover \(\upsilon_\theta=\ph_\theta(d)\) from
+\[
+ \upsilon_\theta+\alpha_\theta(\upsilon_\theta)=\log(K_\theta^4/d).
+\]
+The right side is Lipschitz in \(\theta\), and the left side has a uniformly Lipschitz inverse in phase since \(\operatorname{Lip}(\alpha_\theta)<1\) uniformly on the small-base chart. The fixed-phase comparison therefore gives \(|\upsilon_{\theta'}-\upsilon_\theta|\le C|\theta'-\theta|\). Substitution in \(\xi_*(\theta)+\zeta_\theta(\upsilon_\theta)\) gives the same Lipschitz bound for the inlet velocities on the graph. Combining the damping estimate at fixed \(\xi\) with the \(O(d^{1/3})\) derivative in \(\xi\) in \eqref{eq:refjet} bounds the secant slopes of \(F_\theta(d)/d^\rho-K_\theta\) in magnitude by \(C(d^{1/4}+d^{1/3})\), smaller than half \(\min_\Theta(-K_\theta')\) for small \(d\).
+\end{proof}
+
+
+To recover log compliance from a terminal position, we need a rate for the initial discrepancy \(E_0^{\rm map}=o(1)\) in \eqref{eq:orbit-discrepancy}. The two preparatory flights determine this error at \(d_3\).
+
+\begin{lemma}[Uniform entrance estimate]\label{lem:entr-new}
+At every sufficiently small fixed section and on its terminal bands,
+\[
+ |D-F_\eta(d)|/d^\rho\le C_s\eps^\nu,\quad d/D\le C D^{1/3},\qquad
+ \rho^{-j}\ph_{\widehat\eta}(D)=A_{\rm in}\log(1/\eps)+\chi(H,k)+O_s(\eps^{\nu_\varphi})
+\]
+for some \(\nu,\nu_\varphi>0\). The phase estimate holds also for the true \(\eta\) and at each fixed predecessor with its own index.
+\end{lemma}
+\begin{proof}
+Use \eqref{eq:d2-rate} and the bounded velocity coordinates at \(d_2\). By \eqref{eq:refjet} and \eqref{eq:actual-return}, the ratio \(d_3/(K_\eta C_2^\rho\eps^{9/32})\) differs from one by an algebraically small error. At \(d_3\) the discrepancy from the graph is bounded by the \(T_\eps-T_\eta\) error in \eqref{eq:actual-return} at the inlet \(d_2\) plus \(O(d_2^{1/4}+d_3^{1/3})\).
+
+Thus the entrance error used in \eqref{eq:orbit-discrepancy} is algebraic. Summing \eqref{eq:orbit-discrepancy} through the first overshoot bounds the velocity error at the observed base, giving \eqref{eq:observed-return} on the next return. Iterating the graph phase as in \eqref{eq:forward-phase} and multiplying the terminal error by \(\rho^{-j}=O_s(\log(1/\eps))\) gives \eqref{eq:cascade-phase} for either damping.
+\end{proof}
