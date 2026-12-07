@@ -28,9 +28,9 @@ This builds the manuscript, verifies internal PDF links, checks the mechanical c
 
 ## Citation and discovery
 
-Haibo Lu (2026), *Identifying a contact-law exponent from the last two impacts of a cascade*, preprint. A separate Zenodo record will be linked after archival publication. See [CITATION.cff](CITATION.cff).
+Haibo Lu (2026), *Identifying a contact-law exponent from the last two impacts of a cascade*, preprint. Archived as [Zenodo v1.0.0, DOI 10.5281/zenodo.24915586](https://doi.org/10.5281/zenodo.24915586). See [CITATION.cff](CITATION.cff).
 
 **Keywords:** Painlevé paradox; dynamic jam; compliant contact; contact-law identification; impact cascade; parameter identification; inverse problems; nonsmooth mechanics; dynamical systems.  
 **MSC:** 34A55, 34E15, 70F40, 37N15.
 
-The author and AI-assistance statement are in the paper. Copyright is retained by the author; public access does not grant a separate license to reuse or redistribute the materials.
+The author and AI-assistance statement are in the paper. Copyright is retained by the author. The manuscript and reproduction archive deposited on Zenodo are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
